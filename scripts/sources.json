@@ -1,0 +1,50 @@
+{
+  "fomc-20190130.pdf": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190130a1.pdf",
+    "sha256": "dcdad7c8024f3b3d37a14ccbe5baa54f7d3c41ab54aa0aae6ce35a0a6335f05e"
+  },
+  "fomc-20190320.pdf": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190320a1.pdf",
+    "sha256": "dac76e9b02cdec471ee34e341ebcf418179e77b4b2a7261e419a085e106cc371"
+  },
+  "fomc-20190501.pdf": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190501a1.pdf",
+    "sha256": "7ee47fab7c961682ca133aad29a111eb44877c4399b7cbda5b160d4bcd784c84"
+  },
+  "fomc-20190619.pdf": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190619a1.pdf",
+    "sha256": "3fbab280e6794b6dbd2acfeec3047e5c38dea13eb3ce0cf616d6b023c10fb86f"
+  },
+  "parkspress.html": {
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/08/20/weekly-address-celebrating-100th-anniversary-national-park-service",
+    "sha256": "667f7b154e0aa5dcb536dc46373046b3fa90762706e5614642aa0248169328d1"
+  },
+  "curespress.html": {
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/12/03/weekly-address-pass-21st-century-cures-act",
+    "sha256": "8c5d974f196eead0fefc600d9efb5ebaf55ef05d22d421f45f19c3587e03b545"
+  },
+  "marketpress.html": {
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/04/16/weekly-address-ensuring-our-free-market-works-everyone",
+    "sha256": "7173e0de9e5c230ae345e43e379e0008e0cd3ccd94866081e4243206a339f930"
+  },
+  "laborpress.html": {
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/03/weekly-address-building-upon-legacy-labor-day",
+    "sha256": "1e038ea5c717492162d9afc3f763c9b07f65b854144f5dc8debac76ea75a0030"
+  },
+  "middlepress.html": {
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/10/08/weekly-address-continuing-strengthen-middle-class",
+    "sha256": "500f35e513325e27b4e8fa14a6f646edc7e4d6d69a9438482be7a48d9eb9e4c5"
+  },
+  "labor.mp4": {
+    "url": "https://obamawhitehouse.archives.gov/videos/2016/September/20160903_Weekly_Address_HD.mp4",
+    "sha256": "f9740fac2ad2ce67981a85ea86cef4cd221b335f715b4aa177a829b14762e371"
+  },
+  "middle.mp4": {
+    "url": "https://obamawhitehouse.archives.gov/videos/2016/October/20161008_Weekly_Address_HD.mp4",
+    "sha256": "3f5470ba0dc98db623d2a04dfc98dda0ba466d8d4091623d6b17a5ea423e1a3b"
+  },
+  "holidaypress.html": {
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/12/24/weekly-address-merry-christmas-president-and-first-lady",
+    "sha256": "e7af85eb24d9570866a9d711f3fcc7bd737cc7aaa402afcd73d3bb169e4a56e6"
+  }
+}

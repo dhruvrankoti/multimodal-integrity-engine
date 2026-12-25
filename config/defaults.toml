@@ -1,0 +1,15 @@
+threshold = 0.75
+context_floor = 0.55
+max_tokens = 224
+batch_size = 32
+common_documents = 4
+min_semantic_words = 7
+medium_coverage = 15
+high_coverage = 50
+min_risk_words = 20
+ai_review = 99.9
+# Reproduce these development thresholds with python -m scripts.business
+short_primary = 99.99
+short_confirm = 98.523
+medium_primary = 99.8
+medium_confirm = 97.378

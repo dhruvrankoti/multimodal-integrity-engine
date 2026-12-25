@@ -1,0 +1,43 @@
+{
+  "runtime": {
+    "python": "3.11.12",
+    "machine": "x86_64",
+    "ffmpeg": "ffmpeg version 5.1.9-0+deb12u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "stages": {
+    "ingest_seconds": 10.305,
+    "model_and_preparation_seconds": 7.452,
+    "embedding_and_index_seconds": 3.658,
+    "search_and_reports_seconds": 7.871
+  },
+  "evaluated": 14,
+  "classifier_cutoff": 99.5,
+  "matrix_equal": true,
+  "batch_summary_equal_except_time": true,
+  "mrpc_equal_except_time": true,
+  "mrpc_test": {
+    "n": 1725,
+    "tp": 952,
+    "tn": 269,
+    "fp": 309,
+    "fn": 195,
+    "precision": 0.755,
+    "recall": 0.83,
+    "f1": 0.7907,
+    "specificity": 0.4654,
+    "accuracy": 0.7078
+  },
+  "mrpc_seconds": 40.051,
+  "differing_document_json": [
+    "cures.docx.json",
+    "fomc-20190130.pdf.json",
+    "fomc-20190320.pdf.json",
+    "labor.mp4.json",
+    "labor.pdf.json",
+    "middle.docx.json",
+    "middle.mp4.json",
+    "parks.docx.json"
+  ],
+  "max_transcript_boundary_delta_seconds": 0.04,
+  "max_similarity_delta": 1e-06
+}

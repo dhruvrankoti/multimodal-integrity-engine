@@ -1,0 +1,496 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "match": {
+      "type": "object",
+      "properties": {
+        "matched_file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "similarity_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "method": {
+          "enum": [
+            "normalized exact",
+            "semantic",
+            "verbatim words"
+          ]
+        },
+        "query_passage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "matched_passage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "object",
+          "properties": {
+            "query_start_char": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "query_end_char": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_start_char": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_end_char": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "query_page": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_block": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_paragraph": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_section": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_table": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_row": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_column": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_line": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_segment": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_audio_track": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "query_start_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "query_end_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "query_timestamp": {
+              "type": "string",
+              "pattern": "^\\d+:\\d{2}:\\d{2}\\.\\d{3} - \\d+:\\d{2}:\\d{2}\\.\\d{3}$"
+            },
+            "matched_page": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_block": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_paragraph": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_section": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_table": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_row": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_column": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_line": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_segment": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_audio_track": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "matched_start_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "matched_end_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "matched_timestamp": {
+              "type": "string",
+              "pattern": "^\\d+:\\d{2}:\\d{2}\\.\\d{3} - \\d+:\\d{2}:\\d{2}\\.\\d{3}$"
+            }
+          },
+          "required": [
+            "query_start_char",
+            "query_end_char",
+            "matched_start_char",
+            "matched_end_char"
+          ],
+          "allOf": [
+            {
+              "anyOf": [
+                {
+                  "required": [
+                    "query_page"
+                  ]
+                },
+                {
+                  "required": [
+                    "query_paragraph"
+                  ]
+                },
+                {
+                  "required": [
+                    "query_line"
+                  ]
+                },
+                {
+                  "required": [
+                    "query_timestamp"
+                  ]
+                }
+              ]
+            },
+            {
+              "anyOf": [
+                {
+                  "required": [
+                    "matched_page"
+                  ]
+                },
+                {
+                  "required": [
+                    "matched_paragraph"
+                  ]
+                },
+                {
+                  "required": [
+                    "matched_line"
+                  ]
+                },
+                {
+                  "required": [
+                    "matched_timestamp"
+                  ]
+                }
+              ]
+            }
+          ],
+          "dependentRequired": {
+            "query_timestamp": [
+              "query_segment",
+              "query_start_seconds",
+              "query_end_seconds"
+            ],
+            "matched_timestamp": [
+              "matched_segment",
+              "matched_start_seconds",
+              "matched_end_seconds"
+            ]
+          }
+        },
+        "credited_query_spans": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "review_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "matched_file",
+        "similarity_score",
+        "method",
+        "query_passage",
+        "matched_passage",
+        "location",
+        "credited_query_spans",
+        "review_notes"
+      ]
+    }
+  },
+  "type": "object",
+  "properties": {
+    "document_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "skipped",
+        "error"
+      ]
+    },
+    "total_integrity_risk": {
+      "enum": [
+        "HIGH",
+        "MEDIUM",
+        "LOW",
+        "INSUFFICIENT",
+        "REVIEW",
+        "UNAVAILABLE"
+      ]
+    },
+    "scores": {
+      "type": "object",
+      "properties": {
+        "peer_similarity_percentage": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "external_similarity_percentage": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "ai_generated_probability": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "peer_similarity_percentage",
+        "external_similarity_percentage",
+        "ai_generated_probability"
+      ]
+    },
+    "peer_matches": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/match"
+      }
+    },
+    "multimodal_matches": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/match"
+      }
+    },
+    "external_matches": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/match"
+      }
+    },
+    "explanations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "ai_indicator": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confirmation": {
+          "type": "object",
+          "required": ["model", "revision", "value", "cutoff"],
+          "properties": {
+            "model": {"type": "string"},
+            "revision": {"type": "string"},
+            "value": {"type": "number", "minimum": 0, "maximum": 100},
+            "cutoff": {"type": "number", "minimum": 0, "maximum": 100}
+          }
+        },
+        "decision": {"enum": ["review", "inconclusive", "below cutoff", "abstained"]},
+        "words": {"type": "integer", "minimum": 1},
+        "rule": {"type": "string", "minLength": 1},
+        "cutoff": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "review": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "model": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "string"
+        },
+        "tokens": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "windows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "tokens": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 510
+              },
+              "score": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              }
+            },
+            "required": [
+              "tokens",
+              "score"
+            ]
+          }
+        }
+      },
+      "required": [
+        "value",
+        "reason",
+        "cutoff",
+        "decision",
+        "review"
+      ],
+      "if": {
+        "properties": {
+          "value": {
+            "type": "number"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "model",
+          "rule",
+          "words",
+          "revision",
+          "tokens",
+          "windows"
+        ],
+        "properties": {
+          "review": {
+            "type": "boolean"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "review": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "eligible_words": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "excluded": {
+      "type": "array"
+    },
+    "transcript": {
+      "type": "array"
+    },
+    "external_eligible_words": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "peer_matched_words": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "external_matched_words": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    }
+  },
+  "required": [
+    "document_id",
+    "status",
+    "total_integrity_risk",
+    "scores",
+    "peer_matches",
+    "multimodal_matches",
+    "external_matches",
+    "explanations",
+    "warnings",
+    "ai_indicator",
+    "eligible_words",
+    "excluded",
+    "transcript",
+    "external_eligible_words",
+    "peer_matched_words",
+    "external_matched_words"
+  ]
+}

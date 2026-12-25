@@ -1,0 +1,334 @@
+{
+  "document_id": "middle.docx",
+  "status": "ok",
+  "total_integrity_risk": "MEDIUM",
+  "scores": {
+    "peer_similarity_percentage": 15.6,
+    "external_similarity_percentage": 28.44,
+    "ai_generated_probability": 98.719
+  },
+  "peer_matches": [
+    {
+      "matched_file": "parks.docx",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Have a great weekend.",
+      "matched_passage": "Have a great weekend.",
+      "location": {
+        "query_paragraph": 8,
+        "query_section": 1,
+        "query_start_char": 18,
+        "query_end_char": 39,
+        "matched_paragraph": 7,
+        "matched_section": 1,
+        "matched_start_char": 312,
+        "matched_end_char": 333
+      },
+      "credited_query_spans": [
+        [
+          18,
+          39
+        ]
+      ]
+    }
+  ],
+  "multimodal_matches": [
+    {
+      "matched_file": "middle.mp4",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Between 1980 and 2007, real wages barely grew each year.",
+      "matched_passage": "Between 1980 and 2007, real wages barely grew each year.",
+      "location": {
+        "query_paragraph": 3,
+        "query_section": 1,
+        "query_start_char": 127,
+        "query_end_char": 183,
+        "matched_audio_track": 1,
+        "matched_segment": 2,
+        "matched_start_seconds": 4.8,
+        "matched_end_seconds": 10.06,
+        "matched_start_char": 0,
+        "matched_end_char": 56,
+        "matched_timestamp": "00:00:04.800 - 00:00:10.060"
+      },
+      "credited_query_spans": [
+        [
+          127,
+          183
+        ]
+      ]
+    },
+    {
+      "matched_file": "middle.mp4",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Since 2012, wages have grown around 20 times faster than they did over the almost three decades between 1980 and 2007.",
+      "matched_passage": "Since 2012, wages have grown around 20 times faster than they did over the almost three decades between 1980 and 2007.",
+      "location": {
+        "query_paragraph": 3,
+        "query_section": 1,
+        "query_start_char": 312,
+        "query_end_char": 430,
+        "matched_audio_track": 1,
+        "matched_segment": 5,
+        "matched_start_seconds": 19.32,
+        "matched_end_seconds": 27.94,
+        "matched_start_char": 0,
+        "matched_end_char": 118,
+        "matched_timestamp": "00:00:19.320 - 00:00:27.940"
+      },
+      "credited_query_spans": [
+        [
+          312,
+          430
+        ]
+      ]
+    },
+    {
+      "matched_file": "middle.mp4",
+      "similarity_score": 0.993859,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "But because the policies we’ve put in place are working, working families are finally seeing their wages and incomes rise, too.",
+      "matched_passage": "But because the policies we've put in place are working, working families are finally seeing their wages and incomes rise to.",
+      "location": {
+        "query_paragraph": 3,
+        "query_section": 1,
+        "query_start_char": 184,
+        "query_end_char": 311,
+        "matched_audio_track": 1,
+        "matched_segment": 3,
+        "matched_start_seconds": 10.76,
+        "matched_end_seconds": 18.54,
+        "matched_segment_end": 4,
+        "matched_start_char": 0,
+        "matched_end_char": 125,
+        "matched_timestamp": "00:00:10.760 - 00:00:18.540"
+      },
+      "credited_query_spans": [
+        [
+          184,
+          311
+        ]
+      ]
+    },
+    {
+      "matched_file": "middle.mp4",
+      "similarity_score": 0.982224,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "Even before the recession, working Americans faced decades of slow wage growth.",
+      "matched_passage": "Even before the recession, working Americans face decades of slow wage growth.",
+      "location": {
+        "query_paragraph": 3,
+        "query_section": 1,
+        "query_start_char": 47,
+        "query_end_char": 126,
+        "matched_audio_track": 1,
+        "matched_segment": 1,
+        "matched_start_seconds": 0,
+        "matched_end_seconds": 4.16,
+        "matched_start_char": 0,
+        "matched_end_char": 78,
+        "matched_timestamp": "00:00:00.000 - 00:00:04.160"
+      },
+      "credited_query_spans": [
+        [
+          47,
+          126
+        ]
+      ]
+    }
+  ],
+  "external_matches": [
+    {
+      "matched_file": "middle-archive.txt",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Getting wages to rise again was a harder task. Even before the recession, working Americans faced decades of slow wage growth. Between 1980 and 2007, real wages barely grew each year.",
+      "matched_passage": "Getting wages to rise again was a harder task. Even before the recession, working Americans faced decades of slow wage growth. Between 1980 and 2007, real wages barely grew each year.",
+      "location": {
+        "query_paragraph": 3,
+        "query_section": 1,
+        "query_start_char": 0,
+        "query_end_char": 183,
+        "matched_line": 1,
+        "matched_start_char": 0,
+        "matched_end_char": 183
+      },
+      "credited_query_spans": [
+        [
+          0,
+          46
+        ],
+        [
+          47,
+          126
+        ],
+        [
+          127,
+          183
+        ]
+      ]
+    },
+    {
+      "matched_file": "middle-archive.txt",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Even before the recession, working Americans faced decades of slow wage growth. Between 1980 and 2007, real wages barely grew each year. But because the policies we’ve put in place are working, working families are finally seeing their wages and incomes rise, too.",
+      "matched_passage": "Even before the recession, working Americans faced decades of slow wage growth. Between 1980 and 2007, real wages barely grew each year. But because the policies we’ve put in place are working, working families are finally seeing their wages and incomes rise, too.",
+      "location": {
+        "query_paragraph": 3,
+        "query_section": 1,
+        "query_start_char": 47,
+        "query_end_char": 311,
+        "matched_line": 1,
+        "matched_start_char": 47,
+        "matched_end_char": 311
+      },
+      "credited_query_spans": [
+        [
+          47,
+          126
+        ],
+        [
+          127,
+          183
+        ],
+        [
+          184,
+          311
+        ]
+      ]
+    },
+    {
+      "matched_file": "middle-archive.txt",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Between 1980 and 2007, real wages barely grew each year. But because the policies we’ve put in place are working, working families are finally seeing their wages and incomes rise, too. Since 2012, wages have grown around 20 times faster than they did over the almost three decades between 1980 and 2007.",
+      "matched_passage": "Between 1980 and 2007, real wages barely grew each year. But because the policies we’ve put in place are working, working families are finally seeing their wages and incomes rise, too. Since 2012, wages have grown around 20 times faster than they did over the almost three decades between 1980 and 2007.",
+      "location": {
+        "query_paragraph": 3,
+        "query_section": 1,
+        "query_start_char": 127,
+        "query_end_char": 430,
+        "matched_line": 1,
+        "matched_start_char": 127,
+        "matched_end_char": 430
+      },
+      "credited_query_spans": [
+        [
+          127,
+          183
+        ],
+        [
+          184,
+          311
+        ],
+        [
+          312,
+          430
+        ]
+      ]
+    },
+    {
+      "matched_file": "middle-archive.txt",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Last year, folks’ typical household income rose by $2,800. That’s the single biggest increase on record. And across every race and age group in America, incomes rose and poverty rates fell.",
+      "matched_passage": "Last year, folks’ typical household income rose by $2,800. That’s the single biggest increase on record. And across every race and age group in America, incomes rose and poverty rates fell.",
+      "location": {
+        "query_paragraph": 4,
+        "query_section": 1,
+        "query_start_char": 0,
+        "query_end_char": 189,
+        "matched_line": 2,
+        "matched_start_char": 0,
+        "matched_end_char": 189
+      },
+      "credited_query_spans": [
+        [
+          0,
+          58
+        ],
+        [
+          59,
+          104
+        ],
+        [
+          105,
+          189
+        ]
+      ]
+    },
+    {
+      "matched_file": "middle-archive.txt",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "That’s the single biggest increase on record. And across every race and age group in America, incomes rose and poverty rates fell. We lifted 3.5 million people out of poverty – the largest one-year drop in the poverty rate since 1968.",
+      "matched_passage": "That’s the single biggest increase on record. And across every race and age group in America, incomes rose and poverty rates fell. We lifted 3.5 million people out of poverty – the largest one-year drop in the poverty rate since 1968.",
+      "location": {
+        "query_paragraph": 4,
+        "query_section": 1,
+        "query_start_char": 59,
+        "query_end_char": 293,
+        "matched_line": 2,
+        "matched_start_char": 59,
+        "matched_end_char": 293
+      },
+      "credited_query_spans": [
+        [
+          59,
+          104
+        ],
+        [
+          105,
+          189
+        ],
+        [
+          190,
+          293
+        ]
+      ]
+    }
+  ],
+  "explanations": "436 eligible words after peer filtering. Strongest coverage is 28.44% against local references. Verify attribution and context.",
+  "ai_indicator": {
+    "value": 98.719,
+    "model": "fakespot-ai/roberta-base-ai-text-detection-v1",
+    "revision": "f9cdb14d1f8b105f597d80fa7b56f20c6ea0e9db",
+    "words": 436,
+    "tokens": 542,
+    "windows": [
+      {
+        "tokens": 271,
+        "score": 97.827
+      },
+      {
+        "tokens": 271,
+        "score": 99.612
+      }
+    ],
+    "review": false,
+    "decision": "below cutoff",
+    "rule": "Review at 99.9",
+    "reason": "Uncalibrated writing score. Formal or edited prose may mislead the model.",
+    "cutoff": 99.9
+  },
+  "excluded": [],
+  "eligible_words": 436,
+  "external_eligible_words": 436,
+  "peer_matched_words": 68,
+  "external_matched_words": 124,
+  "warnings": [],
+  "transcript": []
+}

@@ -1,0 +1,30 @@
+{
+  "document_id": "empty.pdf",
+  "status": "skipped",
+  "total_integrity_risk": "UNAVAILABLE",
+  "scores": {
+    "peer_similarity_percentage": null,
+    "external_similarity_percentage": null,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "No score. empty_file",
+  "ai_indicator": {
+    "value": null,
+    "cutoff": 99.9,
+    "decision": "abstained",
+    "review": null,
+    "reason": "File unavailable."
+  },
+  "excluded": [],
+  "eligible_words": 0,
+  "external_eligible_words": 0,
+  "peer_matched_words": 0,
+  "external_matched_words": 0,
+  "warnings": [
+    "empty_file"
+  ],
+  "transcript": []
+}

@@ -1,0 +1,290 @@
+{
+  "document_id": "parks-brief.docx",
+  "status": "ok",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 100.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 96.51
+  },
+  "peer_matches": [
+    {
+      "matched_file": "parks-copy.docx",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "WASHINGTON, DC — In this week's address, President Obama commemorated the 100th anniversary of the National Park Service and encouraged Americans to \"Find Your Park.\" First Lady Michelle Obama and Mrs. Laura Bush are serving as honorary co-chairs of the National Parks Centennial Celebration to raise awareness and help Americans connect with their favorite parks and public lands. Today, military families can access all national parks for free through the Joining Forces initiative, and families with a fourth grader can get a free pass by visiting EveryKidInAPark.org.",
+      "matched_passage": "WASHINGTON, DC — In this week's address, President Obama commemorated the 100th anniversary of the National Park Service and encouraged Americans to \"Find Your Park.\" First Lady Michelle Obama and Mrs. Laura Bush are serving as honorary co-chairs of the National Parks Centennial Celebration to raise awareness and help Americans connect with their favorite parks and public lands. Today, military families can access all national parks for free through the Joining Forces initiative, and families with a fourth grader can get a free pass by visiting EveryKidInAPark.org.",
+      "location": {
+        "query_paragraph": 1,
+        "query_section": 1,
+        "query_start_char": 0,
+        "query_end_char": 571,
+        "matched_paragraph": 1,
+        "matched_section": 1,
+        "matched_start_char": 0,
+        "matched_end_char": 571
+      },
+      "credited_query_spans": [
+        [
+          0,
+          201
+        ],
+        [
+          202,
+          381
+        ],
+        [
+          382,
+          571
+        ]
+      ]
+    },
+    {
+      "matched_file": "parks-copy.docx",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Laura Bush are serving as honorary co-chairs of the National Parks Centennial Celebration to raise awareness and help Americans connect with their favorite parks and public lands. Today, military families can access all national parks for free through the Joining Forces initiative, and families with a fourth grader can get a free pass by visiting EveryKidInAPark.org. The President emphasized his commitment to building on the American tradition of conservation - noting his record of protecting more lands and waters than any other administration.",
+      "matched_passage": "Laura Bush are serving as honorary co-chairs of the National Parks Centennial Celebration to raise awareness and help Americans connect with their favorite parks and public lands. Today, military families can access all national parks for free through the Joining Forces initiative, and families with a fourth grader can get a free pass by visiting EveryKidInAPark.org. The President emphasized his commitment to building on the American tradition of conservation - noting his record of protecting more lands and waters than any other administration.",
+      "location": {
+        "query_paragraph": 1,
+        "query_section": 1,
+        "query_start_char": 202,
+        "query_end_char": 752,
+        "matched_paragraph": 1,
+        "matched_section": 1,
+        "matched_start_char": 202,
+        "matched_end_char": 752
+      },
+      "credited_query_spans": [
+        [
+          202,
+          381
+        ],
+        [
+          382,
+          571
+        ],
+        [
+          572,
+          752
+        ]
+      ]
+    },
+    {
+      "matched_file": "parks-copy.docx",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Today, military families can access all national parks for free through the Joining Forces initiative, and families with a fourth grader can get a free pass by visiting EveryKidInAPark.org. The President emphasized his commitment to building on the American tradition of conservation - noting his record of protecting more lands and waters than any other administration. With the threat of climate change, the President said that protecting our public lands and waters is more important than ever.",
+      "matched_passage": "Today, military families can access all national parks for free through the Joining Forces initiative, and families with a fourth grader can get a free pass by visiting EveryKidInAPark.org. The President emphasized his commitment to building on the American tradition of conservation - noting his record of protecting more lands and waters than any other administration. With the threat of climate change, the President said that protecting our public lands and waters is more important than ever.",
+      "location": {
+        "query_paragraph": 1,
+        "query_section": 1,
+        "query_start_char": 382,
+        "query_end_char": 879,
+        "matched_paragraph": 1,
+        "matched_section": 1,
+        "matched_start_char": 382,
+        "matched_end_char": 879
+      },
+      "credited_query_spans": [
+        [
+          382,
+          571
+        ],
+        [
+          572,
+          752
+        ],
+        [
+          753,
+          879
+        ]
+      ]
+    },
+    {
+      "matched_file": "parks-copy.docx",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "The President emphasized his commitment to building on the American tradition of conservation - noting his record of protecting more lands and waters than any other administration. With the threat of climate change, the President said that protecting our public lands and waters is more important than ever. In the years to come, we must do what we can to continue to protect our parks and our planet for future generations.",
+      "matched_passage": "The President emphasized his commitment to building on the American tradition of conservation - noting his record of protecting more lands and waters than any other administration. With the threat of climate change, the President said that protecting our public lands and waters is more important than ever. In the years to come, we must do what we can to continue to protect our parks and our planet for future generations.",
+      "location": {
+        "query_paragraph": 1,
+        "query_section": 1,
+        "query_start_char": 572,
+        "query_end_char": 996,
+        "matched_paragraph": 1,
+        "matched_section": 1,
+        "matched_start_char": 572,
+        "matched_end_char": 996
+      },
+      "credited_query_spans": [
+        [
+          572,
+          752
+        ],
+        [
+          753,
+          879
+        ],
+        [
+          880,
+          996
+        ]
+      ]
+    },
+    {
+      "matched_file": "parks.docx",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "the 100th anniversary of the National Park Service",
+      "matched_passage": "the 100th anniversary of the National Park Service",
+      "location": {
+        "query_paragraph": 1,
+        "query_section": 1,
+        "query_start_char": 70,
+        "query_end_char": 120,
+        "matched_paragraph": 3,
+        "matched_section": 1,
+        "matched_start_char": 30,
+        "matched_end_char": 80
+      },
+      "credited_query_spans": [
+        [
+          70,
+          120
+        ]
+      ]
+    },
+    {
+      "matched_file": "parks.docx",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "that protecting our public lands and waters is more important than ever",
+      "matched_passage": "that protecting our public lands and waters is more important than ever",
+      "location": {
+        "query_paragraph": 1,
+        "query_section": 1,
+        "query_start_char": 807,
+        "query_end_char": 878,
+        "matched_paragraph": 6,
+        "matched_section": 1,
+        "matched_start_char": 53,
+        "matched_end_char": 124
+      },
+      "credited_query_spans": [
+        [
+          807,
+          878
+        ]
+      ]
+    },
+    {
+      "matched_file": "parks.docx",
+      "similarity_score": 0.849068,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "With the threat of climate change, the President said that protecting our public lands and waters is more important than ever. In the years to come, we must do what we can to continue to protect our parks and our planet for future generations.",
+      "matched_passage": "As we look ahead, the threat of climate change means that protecting our public lands and waters is more important than ever.",
+      "location": {
+        "query_paragraph": 1,
+        "query_section": 1,
+        "query_start_char": 753,
+        "query_end_char": 996,
+        "matched_paragraph": 6,
+        "matched_section": 1,
+        "matched_start_char": 0,
+        "matched_end_char": 125
+      },
+      "credited_query_spans": [
+        [
+          880,
+          996
+        ]
+      ]
+    },
+    {
+      "matched_file": "parks.docx",
+      "similarity_score": 0.829549,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "Today, military families can access all national parks for free through the Joining Forces initiative, and families with a fourth grader can get a free pass by visiting EveryKidInAPark.org.",
+      "matched_passage": "And I want to encourage all of you to “Find Your Park” so that you and your family can experience these sacred places, too. If you’re a military family, you can even get in free through Michelle and Jill Biden’s Joining Forces initiative. And if you’ve got a fourth grader in your family, you can get a free pass, too, by going to EveryKidInAPark.org.",
+      "location": {
+        "query_paragraph": 1,
+        "query_section": 1,
+        "query_start_char": 382,
+        "query_end_char": 571,
+        "matched_paragraph": 3,
+        "matched_section": 1,
+        "matched_start_char": 82,
+        "matched_end_char": 433
+      },
+      "credited_query_spans": [
+        [
+          382,
+          571
+        ]
+      ]
+    },
+    {
+      "matched_file": "parks.docx",
+      "similarity_score": 0.786837,
+      "method": "semantic",
+      "review_notes": [
+        "Figures differ. Verify values and units."
+      ],
+      "query_passage": "The President emphasized his commitment to building on the American tradition of conservation - noting his record of protecting more lands and waters than any other administration. With the threat of climate change, the President said that protecting our public lands and waters is more important than ever. In the years to come, we must do what we can to continue to protect our parks and our planet for future generations.",
+      "matched_passage": "As President, I’m proud to have built upon America’s tradition of conservation. We’ve protected more than 265 million acres of public lands and waters – more than any administration in history. We’ve recovered endangered wildlife species and restored vulnerable ecosystems.",
+      "location": {
+        "query_paragraph": 1,
+        "query_section": 1,
+        "query_start_char": 572,
+        "query_end_char": 996,
+        "matched_paragraph": 5,
+        "matched_section": 1,
+        "matched_start_char": 0,
+        "matched_end_char": 273
+      },
+      "credited_query_spans": [
+        [
+          572,
+          752
+        ]
+      ]
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "157 eligible words after peer filtering. Strongest coverage is 100.0% against peers. Verify attribution and context.",
+  "ai_indicator": {
+    "value": 96.51,
+    "model": "fakespot-ai/roberta-base-ai-text-detection-v1",
+    "revision": "f9cdb14d1f8b105f597d80fa7b56f20c6ea0e9db",
+    "words": 157,
+    "tokens": 186,
+    "windows": [
+      {
+        "tokens": 186,
+        "score": 96.51
+      }
+    ],
+    "review": false,
+    "decision": "inconclusive",
+    "rule": "Review at 99.9 or RoBERTa ≥ 99.8 and ModernBERT ≥ 97.378",
+    "reason": "Short text. This score is uncalibrated. A low score cannot establish human authorship. Check drafts if authorship matters.",
+    "cutoff": 99.9
+  },
+  "excluded": [],
+  "eligible_words": 157,
+  "external_eligible_words": 157,
+  "peer_matched_words": 157,
+  "external_matched_words": 0,
+  "warnings": [],
+  "transcript": []
+}

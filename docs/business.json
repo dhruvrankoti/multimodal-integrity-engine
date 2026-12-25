@@ -1,0 +1,218 @@
+{
+  "100-199": {
+    "thresholds": [
+      99.8,
+      97.378
+    ],
+    "groups": {
+      "development": {
+        "pairs": 1460,
+        "baseline_fp": 37,
+        "baseline_tp": 1349,
+        "extra_fp": 0,
+        "extra_tp": 14,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "baa023cc819cfe76da8da2b924da3f9cf52ba21689a20b465bd2a062a4c7c2bf"
+      },
+      "general": {
+        "pairs": 140,
+        "baseline_fp": 4,
+        "baseline_tp": 136,
+        "extra_fp": 0,
+        "extra_tp": 0,
+        "skipped_human": 0,
+        "skipped_generated": 1,
+        "source_digest": "caf2a1699ab429c4aea1a28c854dcf16ee8601637b92379e1196faf7c6aa79ad"
+      },
+      "business": {
+        "pairs": 60,
+        "baseline_fp": 1,
+        "baseline_tp": 60,
+        "extra_fp": 0,
+        "extra_tp": 0,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "19cd53fdc749e6ea1025baeead037690237f2c50c6aea7bd5668981511717e3d"
+      },
+      "finance": {
+        "pairs": 120,
+        "baseline_fp": 1,
+        "baseline_tp": 114,
+        "extra_fp": 0,
+        "extra_tp": 3,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "158cdd9f959d292697c369ebfb01a80ea023dad2403b7096f300353d1a9c67f6"
+      }
+    }
+  },
+  "pilot_short": {
+    "thresholds": [
+      99.95,
+      91.303
+    ],
+    "groups": {
+      "development": {
+        "pairs": 1460,
+        "baseline_fp": 0,
+        "baseline_tp": 0,
+        "extra_fp": 0,
+        "extra_tp": 842,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "7348efaf06f6ad60c35da5e5663eb3eb57e536eb3241a30a7b0499fa773b4bfa"
+      },
+      "general": {
+        "pairs": 140,
+        "baseline_fp": 0,
+        "baseline_tp": 0,
+        "extra_fp": 0,
+        "extra_tp": 104,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "3ec61eb282e6f3b565a6127112e5d0c8a661ce14da1c8814e71b46e28536deab"
+      },
+      "business": {
+        "pairs": 60,
+        "baseline_fp": 0,
+        "baseline_tp": 0,
+        "extra_fp": 0,
+        "extra_tp": 37,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "8ed34685b1e7e1d2103bab2a93c70232ba43351c3c493fb7a723b73dc8ee46ec"
+      },
+      "finance": {
+        "pairs": 120,
+        "baseline_fp": 0,
+        "baseline_tp": 0,
+        "extra_fp": 0,
+        "extra_tp": 57,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "52da06234cc9a0661e0a1c4ec2a53b079906afd92472626a2eedfed8528ad0e3"
+      }
+    }
+  },
+  "revised_short": {
+    "thresholds": [
+      99.99,
+      98.523
+    ],
+    "training_verifier_max": 98.423,
+    "mail": {
+      "test": {
+        "human": 433,
+        "skipped": 0,
+        "pilot_fp": 1,
+        "final_fp": 0
+      },
+      "train": {
+        "human": 3389,
+        "skipped": 1,
+        "pilot_fp": 1,
+        "final_fp": 0
+      },
+      "validation": {
+        "human": 411,
+        "skipped": 0,
+        "pilot_fp": 0,
+        "final_fp": 0
+      }
+    },
+    "groups": {
+      "business": {
+        "pairs": 60,
+        "baseline_fp": 0,
+        "baseline_tp": 0,
+        "extra_fp": 0,
+        "extra_tp": 8,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "8ed34685b1e7e1d2103bab2a93c70232ba43351c3c493fb7a723b73dc8ee46ec"
+      },
+      "general": {
+        "pairs": 140,
+        "baseline_fp": 0,
+        "baseline_tp": 0,
+        "extra_fp": 0,
+        "extra_tp": 25,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "3ec61eb282e6f3b565a6127112e5d0c8a661ce14da1c8814e71b46e28536deab"
+      },
+      "finance": {
+        "pairs": 120,
+        "baseline_fp": 0,
+        "baseline_tp": 0,
+        "extra_fp": 0,
+        "extra_tp": 5,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "52da06234cc9a0661e0a1c4ec2a53b079906afd92472626a2eedfed8528ad0e3"
+      },
+      "new_business": {
+        "pairs": 120,
+        "baseline_fp": 0,
+        "baseline_tp": 0,
+        "extra_fp": 0,
+        "extra_tp": 19,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "ec687126e8335e1d8fae15079caaa5acb457c5f0abeb9049f7ff045ef60e309f"
+      },
+      "new_general": {
+        "pairs": 120,
+        "baseline_fp": 0,
+        "baseline_tp": 0,
+        "extra_fp": 0,
+        "extra_tp": 11,
+        "skipped_human": 0,
+        "skipped_generated": 0,
+        "source_digest": "2f5077e06bd7121575a44439ca85cfb805cd1c585071754e4b74288f38e0692e"
+      }
+    },
+    "seconds": 69.154,
+    "hardware": "Tesla T4"
+  },
+  "complete_finance": {
+    "60-99": {
+      "human": 225,
+      "skipped_human": 0,
+      "baseline_fp": 0,
+      "final_fp": 0,
+      "generated": 52,
+      "skipped_generated": 0,
+      "baseline_tp": 0,
+      "final_tp": 8
+    },
+    "100-199": {
+      "human": 225,
+      "skipped_human": 0,
+      "baseline_fp": 0,
+      "final_fp": 0,
+      "generated": 225,
+      "skipped_generated": 0,
+      "baseline_tp": 211,
+      "final_tp": 213
+    }
+  },
+  "email": {
+    "60-99": {
+      "human": 433,
+      "skipped_human": 0,
+      "baseline_fp": 0,
+      "final_fp": 0
+    },
+    "100-199": {
+      "human": 420,
+      "skipped_human": 1,
+      "baseline_fp": 0,
+      "final_fp": 0
+    }
+  },
+  "paired_seconds": 138.043,
+  "paired_hardware": "Tesla T4",
+  "complete_answer_and_email_replay": "Windows CPU"
+}

@@ -1,0 +1,457 @@
+{
+  "seconds_to_prediction": 32.439,
+  "stages": {
+    "ingest_seconds": 10.299,
+    "model_and_preparation_seconds": 7.993,
+    "embedding_and_index_seconds": 4.054
+  },
+  "threshold": 0.75,
+  "peer": {
+    "tp": 11,
+    "fp": 1,
+    "tn": 79,
+    "fn": 0,
+    "precision": 0.9167,
+    "recall": 1.0,
+    "f1": 0.9565,
+    "false_positives": [
+      [
+        "middle.docx",
+        "parks.docx"
+      ]
+    ],
+    "false_negatives": []
+  },
+  "external": {
+    "tp": 4,
+    "fp": 0,
+    "tn": 38,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positives": [],
+    "false_negatives": []
+  },
+  "skipped": [
+    "empty.pdf"
+  ],
+  "published_only": {
+    "peer": {
+      "tp": 9,
+      "fp": 1,
+      "tn": 56,
+      "fn": 0,
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1": 0.9474,
+      "false_positives": [
+        [
+          "middle.docx",
+          "parks.docx"
+        ]
+      ],
+      "false_negatives": []
+    },
+    "external": {
+      "tp": 4,
+      "fp": 0,
+      "tn": 32,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positives": [],
+      "false_negatives": []
+    }
+  },
+  "by_relationship": {
+    "cross_modal": {
+      "found": 2,
+      "total": 2
+    },
+    "exact_copy": {
+      "found": 1,
+      "total": 1
+    },
+    "institutional_reuse": {
+      "found": 6,
+      "total": 6
+    },
+    "official_summary": {
+      "found": 2,
+      "total": 2
+    }
+  },
+  "sweep": {
+    "0.6": {
+      "peer": {
+        "tp": 11,
+        "fp": 6,
+        "tn": 74,
+        "fn": 0,
+        "precision": 0.6471,
+        "recall": 1.0,
+        "f1": 0.7857,
+        "false_positives": [
+          [
+            "cures.docx",
+            "labor.pdf"
+          ],
+          [
+            "cures.docx",
+            "parks.docx"
+          ],
+          [
+            "labor.pdf",
+            "middle.docx"
+          ],
+          [
+            "labor.pdf",
+            "middle.mp4"
+          ],
+          [
+            "market.docx",
+            "middle.docx"
+          ],
+          [
+            "middle.docx",
+            "parks.docx"
+          ]
+        ],
+        "false_negatives": []
+      },
+      "external": {
+        "tp": 4,
+        "fp": 3,
+        "tn": 35,
+        "fn": 0,
+        "precision": 0.5714,
+        "recall": 1.0,
+        "f1": 0.7273,
+        "false_positives": [
+          [
+            "labor.pdf",
+            "middle-archive.txt"
+          ],
+          [
+            "market.docx",
+            "middle-archive.txt"
+          ],
+          [
+            "middle.docx",
+            "labor-archive.txt"
+          ]
+        ],
+        "false_negatives": []
+      }
+    },
+    "0.65": {
+      "peer": {
+        "tp": 11,
+        "fp": 5,
+        "tn": 75,
+        "fn": 0,
+        "precision": 0.6875,
+        "recall": 1.0,
+        "f1": 0.8148,
+        "false_positives": [
+          [
+            "cures.docx",
+            "labor.pdf"
+          ],
+          [
+            "cures.docx",
+            "parks.docx"
+          ],
+          [
+            "labor.pdf",
+            "middle.docx"
+          ],
+          [
+            "labor.pdf",
+            "middle.mp4"
+          ],
+          [
+            "middle.docx",
+            "parks.docx"
+          ]
+        ],
+        "false_negatives": []
+      },
+      "external": {
+        "tp": 4,
+        "fp": 1,
+        "tn": 37,
+        "fn": 0,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "false_positives": [
+          [
+            "labor.pdf",
+            "middle-archive.txt"
+          ]
+        ],
+        "false_negatives": []
+      }
+    },
+    "0.7": {
+      "peer": {
+        "tp": 11,
+        "fp": 4,
+        "tn": 76,
+        "fn": 0,
+        "precision": 0.7333,
+        "recall": 1.0,
+        "f1": 0.8462,
+        "false_positives": [
+          [
+            "cures.docx",
+            "parks.docx"
+          ],
+          [
+            "labor.pdf",
+            "middle.docx"
+          ],
+          [
+            "labor.pdf",
+            "middle.mp4"
+          ],
+          [
+            "middle.docx",
+            "parks.docx"
+          ]
+        ],
+        "false_negatives": []
+      },
+      "external": {
+        "tp": 4,
+        "fp": 1,
+        "tn": 37,
+        "fn": 0,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "false_positives": [
+          [
+            "labor.pdf",
+            "middle-archive.txt"
+          ]
+        ],
+        "false_negatives": []
+      }
+    },
+    "0.75": {
+      "peer": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 79,
+        "fn": 0,
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565,
+        "false_positives": [
+          [
+            "middle.docx",
+            "parks.docx"
+          ]
+        ],
+        "false_negatives": []
+      },
+      "external": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 38,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives": [],
+        "false_negatives": []
+      }
+    },
+    "0.8": {
+      "peer": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 79,
+        "fn": 0,
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565,
+        "false_positives": [
+          [
+            "middle.docx",
+            "parks.docx"
+          ]
+        ],
+        "false_negatives": []
+      },
+      "external": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 38,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives": [],
+        "false_negatives": []
+      }
+    },
+    "0.85": {
+      "peer": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 79,
+        "fn": 0,
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565,
+        "false_positives": [
+          [
+            "middle.docx",
+            "parks.docx"
+          ]
+        ],
+        "false_negatives": []
+      },
+      "external": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 38,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives": [],
+        "false_negatives": []
+      }
+    },
+    "0.9": {
+      "peer": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 79,
+        "fn": 0,
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565,
+        "false_positives": [
+          [
+            "middle.docx",
+            "parks.docx"
+          ]
+        ],
+        "false_negatives": []
+      },
+      "external": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 38,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives": [],
+        "false_negatives": []
+      }
+    },
+    "0.95": {
+      "peer": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 79,
+        "fn": 0,
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565,
+        "false_positives": [
+          [
+            "middle.docx",
+            "parks.docx"
+          ]
+        ],
+        "false_negatives": []
+      },
+      "external": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 38,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives": [],
+        "false_negatives": []
+      }
+    }
+  },
+  "style": {
+    "cutoff": 99.9,
+    "scores": {
+      "cures.docx": 76.422,
+      "depot.docx": 4.589,
+      "empty.pdf": null,
+      "fomc-20190130.pdf": 83.204,
+      "fomc-20190320.pdf": 56.96,
+      "fomc-20190501.pdf": 53.508,
+      "fomc-20190619.pdf": 71.234,
+      "labor.mp4": null,
+      "labor.pdf": 99.684,
+      "market.docx": 99.818,
+      "middle.docx": 98.719,
+      "middle.mp4": null,
+      "parks-brief.docx": 96.51,
+      "parks-copy.docx": 96.51,
+      "parks.docx": 99.238
+    },
+    "decisions": {
+      "cures.docx": "below cutoff",
+      "depot.docx": "inconclusive",
+      "empty.pdf": "abstained",
+      "fomc-20190130.pdf": "below cutoff",
+      "fomc-20190320.pdf": "below cutoff",
+      "fomc-20190501.pdf": "below cutoff",
+      "fomc-20190619.pdf": "below cutoff",
+      "labor.mp4": "abstained",
+      "labor.pdf": "below cutoff",
+      "market.docx": "below cutoff",
+      "middle.docx": "below cutoff",
+      "middle.mp4": "abstained",
+      "parks-brief.docx": "inconclusive",
+      "parks-copy.docx": "inconclusive",
+      "parks.docx": "below cutoff"
+    },
+    "abstained": [
+      "labor.mp4",
+      "middle.mp4"
+    ],
+    "decision": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 10,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positives": [],
+      "false_negatives": [
+        "depot.docx"
+      ]
+    }
+  },
+  "published_script_deviation": {
+    "labor.mp4": {
+      "edits": 4,
+      "reference_words": 73,
+      "wer": 0.0548
+    },
+    "middle.mp4": {
+      "edits": 2,
+      "reference_words": 65,
+      "wer": 0.0308
+    }
+  }
+}

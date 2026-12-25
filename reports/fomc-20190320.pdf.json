@@ -1,0 +1,1407 @@
+{
+  "document_id": "fomc-20190320.pdf",
+  "status": "ok",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 85.09,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 56.96
+  },
+  "peer_matches": [
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "Information received since the Federal Open Market Committee met in",
+      "matched_passage": "Information received since the Federal Open Market Committee met in",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 0,
+        "query_end_char": 67,
+        "matched_page": 1,
+        "matched_block": 2,
+        "matched_block_end": 10,
+        "matched_start_char": 0,
+        "matched_end_char": 67
+      },
+      "credited_query_spans": [
+        [
+          0,
+          67
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "on average, in recent months, and the \nunemployment rate has remained low",
+      "matched_passage": "on average, in recent months, and \nthe unemployment rate has remained low",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 300,
+        "query_end_char": 373,
+        "matched_page": 1,
+        "matched_block": 2,
+        "matched_block_end": 10,
+        "matched_start_char": 228,
+        "matched_end_char": 301
+      },
+      "credited_query_spans": [
+        [
+          300,
+          373
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "inflation \nfor items other than food and energy",
+      "matched_passage": "inflation for items other \nthan food and energy",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 591,
+        "query_end_char": 638,
+        "matched_page": 1,
+        "matched_block": 2,
+        "matched_block_end": 10,
+        "matched_start_char": 501,
+        "matched_end_char": 548
+      },
+      "credited_query_spans": [
+        [
+          591,
+          638
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "measures of longer-term inflation expectations are little changed",
+      "matched_passage": "measures of \nlonger-term inflation expectations are little changed",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 779,
+        "query_end_char": 844,
+        "matched_page": 1,
+        "matched_block": 2,
+        "matched_block_end": 10,
+        "matched_start_char": 679,
+        "matched_end_char": 745
+      },
+      "credited_query_spans": [
+        [
+          779,
+          844
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "In light of global economic and financial developments and \nmuted inflation pressures, the Committee will be patient as it determines what future \nadjustments to the target range for the federal funds rate may be appropriate to support \nthese outcomes.",
+      "matched_passage": "In light of global economic and financial developments and \nmuted inflation pressures, the Committee will be patient as it determines what future \nadjustments to the target range for the federal funds rate may be appropriate to support \nthese outcomes.",
+      "location": {
+        "query_page": 1,
+        "query_block": 12,
+        "query_block_end": 20,
+        "query_start_char": 449,
+        "query_end_char": 701,
+        "matched_page": 1,
+        "matched_block": 11,
+        "matched_block_end": 19,
+        "matched_start_char": 449,
+        "matched_end_char": 701
+      },
+      "credited_query_spans": [
+        [
+          449,
+          701
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "measures of labor market conditions, indicators of inflation pressures and inflation",
+      "matched_passage": "measures of labor market conditions, indicators of inflation pressures and inflation",
+      "location": {
+        "query_page": 2,
+        "query_block": 5,
+        "query_block_end": 6,
+        "query_start_char": 0,
+        "query_end_char": 84,
+        "matched_page": 1,
+        "matched_block": 20,
+        "matched_block_end": 24,
+        "matched_start_char": 350,
+        "matched_end_char": 434
+      },
+      "credited_query_spans": [
+        [
+          0,
+          84
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "expectations, and readings on financial and international developments",
+      "matched_passage": "expectations, and readings on financial and international developments",
+      "location": {
+        "query_page": 2,
+        "query_block": 5,
+        "query_block_end": 6,
+        "query_start_char": 86,
+        "query_end_char": 156,
+        "matched_page": 2,
+        "matched_block": 5,
+        "matched_start_char": 0,
+        "matched_end_char": 70
+      },
+      "credited_query_spans": [
+        [
+          86,
+          156
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Voting for the FOMC monetary policy action were: Jerome H. Powell, Chairman; \nJohn C. Williams, Vice Chairman; Michelle W.",
+      "matched_passage": "Voting for the FOMC monetary policy action were: Jerome H. Powell, Chairman; \nJohn C. Williams, Vice Chairman; Michelle W.",
+      "location": {
+        "query_page": 2,
+        "query_block": 7,
+        "query_block_end": 9,
+        "query_start_char": 0,
+        "query_end_char": 122,
+        "matched_page": 2,
+        "matched_block": 6,
+        "matched_block_end": 8,
+        "matched_start_char": 0,
+        "matched_end_char": 122
+      },
+      "credited_query_spans": [
+        [
+          0,
+          58
+        ],
+        [
+          59,
+          85
+        ],
+        [
+          86,
+          122
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Powell, Chairman; \nJohn C. Williams, Vice Chairman; Michelle W. Bowman; Lael Brainard; James Bullard; \nRichard H.",
+      "matched_passage": "Powell, Chairman; \nJohn C. Williams, Vice Chairman; Michelle W. Bowman; Lael Brainard; James Bullard; \nRichard H.",
+      "location": {
+        "query_page": 2,
+        "query_block": 7,
+        "query_block_end": 9,
+        "query_start_char": 59,
+        "query_end_char": 172,
+        "matched_page": 2,
+        "matched_block": 6,
+        "matched_block_end": 8,
+        "matched_start_char": 59,
+        "matched_end_char": 172
+      },
+      "credited_query_spans": [
+        [
+          59,
+          85
+        ],
+        [
+          86,
+          122
+        ],
+        [
+          123,
+          172
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "2019, the Federal Open Market Committee directs the \nDesk to undertake open market operations as necessary to maintain the federal \nfunds rate in a target range of 2-1/4 to 2-1/2 percent, including overnight \nreverse repurchase operations (and reverse repurchase operations with \nmaturities of more than one day when necessary to accommodate weekend, \nholiday, or similar trading conventions) at an offering rate of 2.25 percent, in \namounts limited only by the value of Treasury securities held outright in the \nSystem Open Market Account that are available for such operations and by a",
+      "matched_passage": "2019, the Federal Open Market Committee directs \nthe Desk to undertake open market operations as necessary to maintain the \nfederal funds rate in a target range of 2-1/4 to 2-1/2 percent, including \novernight reverse repurchase operations (and reverse repurchase \noperations with maturities of more than one day when necessary to \naccommodate weekend, holiday, or similar trading conventions) at an \noffering rate of 2.25 percent, in amounts limited only by the value of \nTreasury securities held outright in the System Open Market Account that \nare available for such operations and by a",
+      "location": {
+        "query_page": 3,
+        "query_block": 7,
+        "query_start_char": 21,
+        "query_end_char": 608,
+        "matched_page": 3,
+        "matched_block": 7,
+        "matched_start_char": 23,
+        "matched_end_char": 611
+      },
+      "credited_query_spans": [
+        [
+          21,
+          608
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "The Committee directs the Desk to continue rolling over at auction the amount \nof principal payments from the Federal Reserve’s holdings of Treasury \nsecurities maturing during each calendar month that exceeds $30 billion, and \nto continue reinvesting in agency mortgage-backed securities the amount of \nprincipal payments from the Federal Reserve’s holdings of agency debt and \nagency mortgage-backed securities received during each calendar month that \nexceeds $20 billion.",
+      "matched_passage": "The Committee directs the Desk to continue rolling over at auction the \namount of principal payments from the Federal Reserve’s holdings of \nTreasury securities maturing during each calendar month that exceeds $30 \nbillion, and to continue reinvesting in agency mortgage-backed securities \nthe amount of principal payments from the Federal Reserve’s holdings of \nagency debt and agency mortgage-backed securities received during each \ncalendar month that exceeds $20 billion.",
+      "location": {
+        "query_page": 3,
+        "query_block": 8,
+        "query_start_char": 0,
+        "query_end_char": 475,
+        "matched_page": 3,
+        "matched_block": 8,
+        "matched_start_char": 0,
+        "matched_end_char": 475
+      },
+      "credited_query_spans": [
+        [
+          0,
+          475
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "Information received since the Federal Open Market Committee met in",
+      "matched_passage": "Information received since the Federal Open Market Committee met in",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 0,
+        "query_end_char": 67,
+        "matched_page": 1,
+        "matched_block": 3,
+        "matched_block_end": 10,
+        "matched_start_char": 0,
+        "matched_end_char": 67
+      },
+      "credited_query_spans": [
+        [
+          0,
+          67
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "job gains have been solid, on average, in recent months, and the \nunemployment rate has remained low",
+      "matched_passage": "Job gains \nhave been solid, on average, in recent months, and the unemployment rate has remained \nlow",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 273,
+        "query_end_char": 373,
+        "matched_page": 1,
+        "matched_block": 3,
+        "matched_block_end": 10,
+        "matched_start_char": 172,
+        "matched_end_char": 273
+      },
+      "credited_query_spans": [
+        [
+          273,
+          373
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "growth of \nhousehold spending and business fixed investment",
+      "matched_passage": "Growth of household spending and business fixed investment",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 410,
+        "query_end_char": 469,
+        "matched_page": 1,
+        "matched_block": 3,
+        "matched_block_end": 10,
+        "matched_start_char": 276,
+        "matched_end_char": 334
+      },
+      "credited_query_spans": [
+        [
+          410,
+          469
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "inflation \nfor items other than food and energy",
+      "matched_passage": "inflation for items other than food and energy",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 591,
+        "query_end_char": 638,
+        "matched_page": 1,
+        "matched_block": 3,
+        "matched_block_end": 10,
+        "matched_start_char": 409,
+        "matched_end_char": 455
+      },
+      "credited_query_spans": [
+        [
+          591,
+          638
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "On balance, market-based \nmeasures of inflation compensation have remained low in recent months, and",
+      "matched_passage": "On balance, market-based measures of inflation \ncompensation have remained low in recent months, and",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 664,
+        "query_end_char": 764,
+        "matched_page": 1,
+        "matched_block": 3,
+        "matched_block_end": 10,
+        "matched_start_char": 505,
+        "matched_end_char": 605
+      },
+      "credited_query_spans": [
+        [
+          664,
+          764
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "measures of longer-term inflation expectations are little changed",
+      "matched_passage": "measures of longer-term \ninflation expectations are little changed",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 779,
+        "query_end_char": 844,
+        "matched_page": 1,
+        "matched_block": 3,
+        "matched_block_end": 10,
+        "matched_start_char": 619,
+        "matched_end_char": 685
+      },
+      "credited_query_spans": [
+        [
+          779,
+          844
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "In light of global economic and financial developments and \nmuted inflation pressures, the Committee will be patient as it determines what future \nadjustments to the target range for the federal funds rate may be appropriate to support \nthese outcomes.",
+      "matched_passage": "In light of global \neconomic and financial developments and muted inflation pressures, the Committee will be \npatient as it determines what future adjustments to the target range for the federal funds rate may \nbe appropriate to support these outcomes.",
+      "location": {
+        "query_page": 1,
+        "query_block": 12,
+        "query_block_end": 20,
+        "query_start_char": 449,
+        "query_end_char": 701,
+        "matched_page": 1,
+        "matched_block": 11,
+        "matched_block_end": 18,
+        "matched_start_char": 448,
+        "matched_end_char": 700
+      },
+      "credited_query_spans": [
+        [
+          449,
+          701
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "measures of labor market conditions, indicators of inflation pressures and inflation \nexpectations, and readings on financial and international developments.",
+      "matched_passage": "measures of labor \nmarket conditions, indicators of inflation pressures and inflation expectations, and readings on \nfinancial and international developments.",
+      "location": {
+        "query_page": 2,
+        "query_block": 5,
+        "query_block_end": 6,
+        "query_start_char": 0,
+        "query_end_char": 157,
+        "matched_page": 1,
+        "matched_block": 19,
+        "matched_block_end": 24,
+        "matched_start_char": 349,
+        "matched_end_char": 507
+      },
+      "credited_query_spans": [
+        [
+          0,
+          157
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Voting for the FOMC monetary policy action were: Jerome H.",
+      "matched_passage": "Voting for the FOMC monetary policy action were: Jerome H.",
+      "location": {
+        "query_page": 2,
+        "query_block": 7,
+        "query_block_end": 9,
+        "query_start_char": 0,
+        "query_end_char": 58,
+        "matched_page": 1,
+        "matched_block": 25,
+        "matched_start_char": 0,
+        "matched_end_char": 58
+      },
+      "credited_query_spans": [
+        [
+          0,
+          58
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "Bowman; Lael Brainard; James Bullard; \nRichard H.",
+      "matched_passage": "Bowman; Lael Brainard; James Bullard; Richard H.",
+      "location": {
+        "query_page": 2,
+        "query_block": 7,
+        "query_block_end": 9,
+        "query_start_char": 123,
+        "query_end_char": 172,
+        "matched_page": 1,
+        "matched_block": 26,
+        "matched_block_end": 27,
+        "matched_start_char": 34,
+        "matched_end_char": 82
+      },
+      "credited_query_spans": [
+        [
+          123,
+          172
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "the interest rate paid on required and excess reserve balances",
+      "matched_passage": "the interest rate paid on required and excess reserve balances",
+      "location": {
+        "query_page": 3,
+        "query_block": 5,
+        "query_start_char": 87,
+        "query_end_char": 149,
+        "matched_page": 2,
+        "matched_block": 4,
+        "matched_start_char": 194,
+        "matched_end_char": 256
+      },
+      "credited_query_spans": [
+        [
+          87,
+          149
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "over at auction the amount \nof principal payments from the Federal Reserve’s holdings of Treasury \nsecurities maturing during each calendar month that exceeds",
+      "matched_passage": "over at auction the \namount of principal payments from the Federal Reserve’s holdings of Treasury \nsecurities maturing during each calendar month that exceeds",
+      "location": {
+        "query_page": 3,
+        "query_block": 8,
+        "query_start_char": 51,
+        "query_end_char": 209,
+        "matched_page": 2,
+        "matched_block": 7,
+        "matched_start_char": 62,
+        "matched_end_char": 220
+      },
+      "credited_query_spans": [
+        [
+          51,
+          209
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "to continue reinvesting in agency mortgage-backed securities the amount of \nprincipal payments from the Federal Reserve’s holdings of agency debt and \nagency mortgage-backed securities received during each calendar month that \nexceeds $20 billion",
+      "matched_passage": "to continue reinvesting in agency mortgage-backed \nsecurities the amount of principal payments from the Federal Reserve’s holdings \nof agency debt and agency mortgage-backed securities received during each \ncalendar month that exceeds $20 billion",
+      "location": {
+        "query_page": 3,
+        "query_block": 8,
+        "query_start_char": 228,
+        "query_end_char": 474,
+        "matched_page": 2,
+        "matched_block": 7,
+        "matched_start_char": 267,
+        "matched_end_char": 513
+      },
+      "credited_query_spans": [
+        [
+          228,
+          474
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "Information received since the Federal Open Market Committee met in",
+      "matched_passage": "Information received since the Federal Open Market Committee met in",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 0,
+        "query_end_char": 67,
+        "matched_page": 1,
+        "matched_block": 4,
+        "matched_block_end": 11,
+        "matched_start_char": 0,
+        "matched_end_char": 67
+      },
+      "credited_query_spans": [
+        [
+          0,
+          67
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "job gains have been solid, on average, in recent months, and the \nunemployment rate has remained low",
+      "matched_passage": "Job \ngains have been solid, on average, in recent months, and the unemployment rate has remained \nlow",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 273,
+        "query_end_char": 373,
+        "matched_page": 1,
+        "matched_block": 4,
+        "matched_block_end": 11,
+        "matched_start_char": 178,
+        "matched_end_char": 279
+      },
+      "credited_query_spans": [
+        [
+          273,
+          373
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "inflation \nfor items other than food and energy",
+      "matched_passage": "inflation for items other than food and energy",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 591,
+        "query_end_char": 638,
+        "matched_page": 1,
+        "matched_block": 4,
+        "matched_block_end": 11,
+        "matched_start_char": 474,
+        "matched_end_char": 520
+      },
+      "credited_query_spans": [
+        [
+          591,
+          638
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "measures of longer-term inflation expectations are little changed",
+      "matched_passage": "measures of longer-term \ninflation expectations are little changed",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 779,
+        "query_end_char": 844,
+        "matched_page": 1,
+        "matched_block": 4,
+        "matched_block_end": 11,
+        "matched_start_char": 628,
+        "matched_end_char": 694
+      },
+      "credited_query_spans": [
+        [
+          779,
+          844
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "the target range for the federal funds rate",
+      "matched_passage": "the target range for the federal funds rate",
+      "location": {
+        "query_page": 1,
+        "query_block": 12,
+        "query_block_end": 20,
+        "query_start_char": 611,
+        "query_end_char": 654,
+        "matched_page": 2,
+        "matched_block": 4,
+        "matched_block_end": 8,
+        "matched_start_char": 319,
+        "matched_end_char": 362
+      },
+      "credited_query_spans": [
+        [
+          611,
+          654
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 1.0,
+      "method": "normalized exact",
+      "review_notes": [],
+      "query_passage": "measures of labor market conditions, indicators of inflation pressures and inflation \nexpectations, and readings on financial and international developments.",
+      "matched_passage": "measures of labor \nmarket conditions, indicators of inflation pressures and inflation expectations, and readings on \nfinancial and international developments.",
+      "location": {
+        "query_page": 2,
+        "query_block": 5,
+        "query_block_end": 6,
+        "query_start_char": 0,
+        "query_end_char": 157,
+        "matched_page": 1,
+        "matched_block": 21,
+        "matched_block_end": 26,
+        "matched_start_char": 349,
+        "matched_end_char": 507
+      },
+      "credited_query_spans": [
+        [
+          0,
+          157
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "The Committee directs the Desk to continue rolling over at auction the amount \nof principal payments from the Federal Reserve’s holdings of Treasury \nsecurities maturing during each calendar month that exceeds",
+      "matched_passage": "The Committee directs the Desk to continue rolling over at auction the amount of \nprincipal payments from the Federal Reserve’s holdings of Treasury securities \nmaturing during each calendar month that exceeds",
+      "location": {
+        "query_page": 3,
+        "query_block": 8,
+        "query_start_char": 0,
+        "query_end_char": 209,
+        "matched_page": 3,
+        "matched_block": 9,
+        "matched_start_char": 0,
+        "matched_end_char": 209
+      },
+      "credited_query_spans": [
+        [
+          0,
+          209
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 1.0,
+      "method": "verbatim words",
+      "review_notes": [],
+      "query_passage": "billion, and \nto continue reinvesting in agency mortgage-backed securities the amount of \nprincipal payments from the Federal Reserve’s holdings of agency debt and \nagency mortgage-backed securities received during each calendar month that \nexceeds $20 billion",
+      "matched_passage": "billion, and to continue \nreinvesting in agency mortgage-backed securities the amount of principal \npayments from the Federal Reserve’s holdings of agency debt and agency \nmortgage-backed securities received during each calendar month that exceeds \n$20 billion",
+      "location": {
+        "query_page": 3,
+        "query_block": 8,
+        "query_start_char": 214,
+        "query_end_char": 474,
+        "matched_page": 3,
+        "matched_block": 9,
+        "matched_start_char": 214,
+        "matched_end_char": 474
+      },
+      "credited_query_spans": [
+        [
+          214,
+          474
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 0.997816,
+      "method": "semantic",
+      "review_notes": [
+        "Figures differ. Verify values and units."
+      ],
+      "query_passage": "“Effective March 21, 2019, the Federal Open Market Committee directs the \nDesk to undertake open market operations as necessary to maintain the federal \nfunds rate in a target range of 2-1/4 to 2-1/2 percent, including overnight \nreverse repurchase operations (and reverse repurchase operations with \nmaturities of more than one day when necessary to accommodate weekend, \nholiday, or similar trading conventions) at an offering rate of 2.25 percent, in \namounts limited only by the value of Treasury securities held outright in the \nSystem Open Market Account that are available for such operations and by a \nper-counterparty limit of $30 billion per day.",
+      "matched_passage": "“Effective June 20, 2019, the Federal Open Market Committee directs the Desk to \nundertake open market operations as necessary to maintain the federal funds rate \nin a target range of 2-1/4 to 2-1/2 percent, including overnight reverse repurchase \noperations (and reverse repurchase operations with maturities of more than one \nday when necessary to accommodate weekend, holiday, or similar trading \nconventions) at an offering rate of 2.25 percent, in amounts limited only by the \nvalue of Treasury securities held outright in the System Open Market Account \nthat are available for such operations and by a per-counterparty limit of \n$30 billion per day.",
+      "location": {
+        "query_page": 3,
+        "query_block": 7,
+        "query_start_char": 0,
+        "query_end_char": 656,
+        "matched_page": 3,
+        "matched_block": 8,
+        "matched_start_char": 0,
+        "matched_end_char": 655
+      },
+      "credited_query_spans": [
+        [
+          0,
+          656
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 0.994259,
+      "method": "semantic",
+      "review_notes": [
+        "Figures differ. Verify values and units."
+      ],
+      "query_passage": "“Effective March 21, 2019, the Federal Open Market Committee directs the \nDesk to undertake open market operations as necessary to maintain the federal \nfunds rate in a target range of 2-1/4 to 2-1/2 percent, including overnight \nreverse repurchase operations (and reverse repurchase operations with \nmaturities of more than one day when necessary to accommodate weekend, \nholiday, or similar trading conventions) at an offering rate of 2.25 percent, in \namounts limited only by the value of Treasury securities held outright in the \nSystem Open Market Account that are available for such operations and by a \nper-counterparty limit of $30 billion per day.",
+      "matched_passage": "“Effective May 2, 2019, the Federal Open Market Committee directs the Desk to \nundertake open market operations as necessary to maintain the federal funds rate \nin a target range of 2-1/4 to 2-1/2 percent, including overnight reverse repurchase \noperations (and reverse repurchase operations with maturities of more than one \nday when necessary to accommodate weekend, holiday, or similar trading \nconventions) at an offering rate of 2.25 percent, in amounts limited only by the \nvalue of Treasury securities held outright in the System Open Market Account \nthat are available for such operations and by a per-counterparty limit of $30 \nbillion per day.",
+      "location": {
+        "query_page": 3,
+        "query_block": 7,
+        "query_start_char": 0,
+        "query_end_char": 656,
+        "matched_page": 2,
+        "matched_block": 6,
+        "matched_start_char": 0,
+        "matched_end_char": 653
+      },
+      "credited_query_spans": [
+        [
+          0,
+          656
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 0.982463,
+      "method": "semantic",
+      "review_notes": [
+        "Figures differ. Verify values and units."
+      ],
+      "query_passage": "maintain the interest rate paid on required and excess reserve balances at 2.40 \npercent, effective March 21, 2019.",
+      "matched_passage": "maintain the interest rate paid on required and excess reserve balances at 2.40 \npercent, effective January 31, 2019.",
+      "location": {
+        "query_page": 3,
+        "query_block": 5,
+        "query_start_char": 78,
+        "query_end_char": 193,
+        "matched_page": 3,
+        "matched_block": 5,
+        "matched_start_char": 78,
+        "matched_end_char": 195
+      },
+      "credited_query_spans": [
+        [
+          78,
+          193
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 0.975969,
+      "method": "semantic",
+      "review_notes": [
+        "Figures differ. Verify values and units."
+      ],
+      "query_passage": "maintain the interest rate paid on required and excess reserve balances at 2.40 \npercent, effective March 21, 2019.",
+      "matched_passage": "maintain \nthe interest rate paid on required and excess reserve balances at 2.35 percent, effective \nJune 20, 2019.",
+      "location": {
+        "query_page": 3,
+        "query_block": 5,
+        "query_start_char": 78,
+        "query_end_char": 193,
+        "matched_page": 3,
+        "matched_block": 6,
+        "matched_start_char": 77,
+        "matched_end_char": 192
+      },
+      "credited_query_spans": [
+        [
+          78,
+          193
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 0.939878,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "Voting for the FOMC monetary policy action were: Jerome H. Powell, Chairman; \nJohn C. Williams, Vice Chairman; Michelle W.",
+      "matched_passage": "Voting for the FOMC monetary policy action were: Jerome H. Powell, Chair; John C.",
+      "location": {
+        "query_page": 2,
+        "query_block": 7,
+        "query_block_end": 9,
+        "query_start_char": 0,
+        "query_end_char": 122,
+        "matched_page": 1,
+        "matched_block": 25,
+        "matched_start_char": 0,
+        "matched_end_char": 81
+      },
+      "credited_query_spans": [
+        [
+          0,
+          58
+        ],
+        [
+          59,
+          85
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190501.pdf",
+      "similarity_score": 0.919719,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "Williams, Vice Chairman; Michelle W. Bowman; Lael Brainard; James Bullard; \nRichard H.",
+      "matched_passage": "Williams, Vice Chair; Michelle W. Bowman; Lael Brainard; James Bullard; Richard H.",
+      "location": {
+        "query_page": 2,
+        "query_block": 7,
+        "query_block_end": 9,
+        "query_start_char": 86,
+        "query_end_char": 172,
+        "matched_page": 1,
+        "matched_block": 26,
+        "matched_block_end": 27,
+        "matched_start_char": 0,
+        "matched_end_char": 82
+      },
+      "credited_query_spans": [
+        [
+          86,
+          122
+        ],
+        [
+          123,
+          172
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 0.88334,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "Voting for the FOMC monetary policy action were: Jerome H. Powell, Chairman; \nJohn C. Williams, Vice Chairman; Michelle W.",
+      "matched_passage": "Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, \nVice Chair; Michelle W.",
+      "location": {
+        "query_page": 2,
+        "query_block": 7,
+        "query_block_end": 9,
+        "query_start_char": 0,
+        "query_end_char": 122,
+        "matched_page": 2,
+        "matched_block": 4,
+        "matched_block_end": 8,
+        "matched_start_char": 0,
+        "matched_end_char": 110
+      },
+      "credited_query_spans": [
+        [
+          0,
+          58
+        ],
+        [
+          59,
+          85
+        ],
+        [
+          86,
+          122
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190130.pdf",
+      "similarity_score": 0.872205,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "Recent indicators point to slower growth of \nhousehold spending and business fixed investment in the first quarter.  On a 12-month \nbasis, overall inflation has declined, largely as a result of lower energy prices; inflation \nfor items other than food and energy remains near 2 percent.  On balance, market-based \nmeasures of inflation compensation have remained low in recent months, and survey-\nbased measures of longer-term inflation expectations are little changed.",
+      "matched_passage": "Household spending has continued to grow \nstrongly, while growth of business fixed investment has moderated from its rapid pace \nearlier last year.  On a 12-month basis, both overall inflation and inflation for items other \nthan food and energy remain near 2 percent.  Although market-based measures of \ninflation compensation have moved lower in recent months, survey-based measures of \nlonger-term inflation expectations are little changed.",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 376,
+        "query_end_char": 845,
+        "matched_page": 1,
+        "matched_block": 2,
+        "matched_block_end": 10,
+        "matched_start_char": 304,
+        "matched_end_char": 746
+      },
+      "credited_query_spans": [
+        [
+          376,
+          491
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 0.868526,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "Information received since the Federal Open Market Committee met in January \nindicates that the labor market remains strong but that growth of economic activity has \nslowed from its solid rate in the fourth quarter.  Payroll employment was little changed in \nFebruary, but job gains have been solid, on average, in recent months, and the \nunemployment rate has remained low.  Recent indicators point to slower growth of \nhousehold spending and business fixed investment in the first quarter.",
+      "matched_passage": "Information received since the Federal Open Market Committee met in May indicates \nthat the labor market remains strong and that economic activity is rising at a moderate rate.  Job \ngains have been solid, on average, in recent months, and the unemployment rate has remained \nlow.  Although growth of household spending appears to have picked up from earlier in the year, \nindicators of business fixed investment have been soft.",
+      "location": {
+        "query_page": 1,
+        "query_block": 2,
+        "query_block_end": 11,
+        "query_start_char": 0,
+        "query_end_char": 491,
+        "matched_page": 1,
+        "matched_block": 4,
+        "matched_block_end": 11,
+        "matched_start_char": 0,
+        "matched_end_char": 428
+      },
+      "credited_query_spans": [
+        [
+          376,
+          491
+        ]
+      ]
+    },
+    {
+      "matched_file": "fomc-20190619.pdf",
+      "similarity_score": 0.868348,
+      "method": "semantic",
+      "review_notes": [],
+      "query_passage": "Williams, Vice Chairman; Michelle W. Bowman; Lael Brainard; James Bullard; \nRichard H.",
+      "matched_passage": "Williams, \nVice Chair; Michelle W. Bowman; Lael Brainard; Richard H.",
+      "location": {
+        "query_page": 2,
+        "query_block": 7,
+        "query_block_end": 9,
+        "query_start_char": 86,
+        "query_end_char": 172,
+        "matched_page": 2,
+        "matched_block": 4,
+        "matched_block_end": 8,
+        "matched_start_char": 76,
+        "matched_end_char": 144
+      },
+      "credited_query_spans": [
+        [
+          86,
+          122
+        ],
+        [
+          123,
+          172
+        ]
+      ]
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "409 eligible words after peer filtering. Strongest coverage is 85.09% against peers. Verify attribution and context. Excluded 359 words shared across submissions. Multiple sources also share excluded text. Check for successive editions or a common template.",
+  "ai_indicator": {
+    "value": 56.96,
+    "model": "fakespot-ai/roberta-base-ai-text-detection-v1",
+    "revision": "f9cdb14d1f8b105f597d80fa7b56f20c6ea0e9db",
+    "words": 770,
+    "tokens": 941,
+    "windows": [
+      {
+        "tokens": 470,
+        "score": 69.806
+      },
+      {
+        "tokens": 471,
+        "score": 44.142
+      }
+    ],
+    "review": false,
+    "decision": "below cutoff",
+    "rule": "Review at 99.9",
+    "reason": "Uncalibrated writing score. Formal or edited prose may mislead the model.",
+    "cutoff": 99.9
+  },
+  "excluded": [
+    {
+      "reason": "running_margin",
+      "page": 2,
+      "block": 1
+    },
+    {
+      "reason": "running_margin",
+      "page": 3,
+      "block": 1
+    },
+    {
+      "reason": "running_margin",
+      "page": 4,
+      "block": 1
+    },
+    {
+      "reason": "common_text",
+      "words": 6,
+      "passage": "For release at 2 p.m.",
+      "page": 1,
+      "block": 1,
+      "start_char": 2,
+      "end_char": 23
+    },
+    {
+      "reason": "common_text",
+      "words": 15,
+      "passage": "Consistent with its statutory mandate, the Committee seeks to foster maximum \nemployment and price stability.",
+      "page": 1,
+      "block": 12,
+      "block_end": 20,
+      "start_char": 0,
+      "end_char": 109
+    },
+    {
+      "reason": "common_text",
+      "words": 25,
+      "passage": "In support of these goals, the Committee decided to \nmaintain the target range for the federal funds rate at 2-1/4 to 2-1/2 percent.",
+      "page": 1,
+      "block": 12,
+      "block_end": 20,
+      "start_char": 111,
+      "end_char": 243
+    },
+    {
+      "reason": "common_text",
+      "words": 28,
+      "passage": "The \nCommittee continues to view sustained expansion of economic activity, strong labor \nmarket conditions, and inflation near the Committee’s symmetric 2 percent objective as \nthe most likely outcomes.",
+      "page": 1,
+      "block": 12,
+      "block_end": 20,
+      "start_char": 245,
+      "end_char": 447
+    },
+    {
+      "reason": "common_text",
+      "words": 40,
+      "passage": "In determining the timing and size of future adjustments to the target range for the \nfederal funds rate, the Committee will assess realized and expected economic conditions \nrelative to its maximum employment objective and its symmetric 2 percent inflation \nobjective.",
+      "page": 1,
+      "block": 21,
+      "block_end": 24,
+      "start_char": 0,
+      "end_char": 269
+    },
+    {
+      "reason": "common_text",
+      "words": 12,
+      "passage": "This assessment will take into account a wide range of information, including",
+      "page": 1,
+      "block": 21,
+      "block_end": 24,
+      "start_char": 271,
+      "end_char": 348
+    },
+    {
+      "reason": "common_text",
+      "words": 1,
+      "passage": "(more)",
+      "page": 1,
+      "block": 26,
+      "start_char": 0,
+      "end_char": 6
+    },
+    {
+      "reason": "shared_margin",
+      "words": 1,
+      "passage": "- 2 -",
+      "page": 2,
+      "block": 4,
+      "start_char": 0,
+      "end_char": 5
+    },
+    {
+      "reason": "common_text",
+      "words": 3,
+      "passage": "Clarida; Charles L.",
+      "page": 2,
+      "block": 7,
+      "block_end": 9,
+      "start_char": 173,
+      "end_char": 192
+    },
+    {
+      "reason": "common_text",
+      "words": 3,
+      "passage": "Evans; Esther L.",
+      "page": 2,
+      "block": 7,
+      "block_end": 9,
+      "start_char": 193,
+      "end_char": 209
+    },
+    {
+      "reason": "common_text",
+      "words": 3,
+      "passage": "George; Randal K.",
+      "page": 2,
+      "block": 7,
+      "block_end": 9,
+      "start_char": 210,
+      "end_char": 227
+    },
+    {
+      "reason": "common_text",
+      "words": 4,
+      "passage": "Quarles; and Eric S.",
+      "page": 2,
+      "block": 7,
+      "block_end": 9,
+      "start_char": 228,
+      "end_char": 248
+    },
+    {
+      "reason": "common_text",
+      "words": 1,
+      "passage": "Rosengren.",
+      "page": 2,
+      "block": 10,
+      "start_char": 0,
+      "end_char": 10
+    },
+    {
+      "reason": "common_text",
+      "words": 1,
+      "passage": "- 0 -",
+      "page": 2,
+      "block": 11,
+      "start_char": 0,
+      "end_char": 5
+    },
+    {
+      "reason": "common_text",
+      "words": 5,
+      "passage": "Decisions Regarding Monetary Policy Implementation",
+      "page": 3,
+      "block": 3,
+      "start_char": 0,
+      "end_char": 50
+    },
+    {
+      "reason": "common_text",
+      "words": 25,
+      "passage": "The Federal Reserve has made the following decisions to implement the monetary policy \nstance announced by the Federal Open Market Committee in its statement on",
+      "page": 3,
+      "block": 4,
+      "start_char": 0,
+      "end_char": 160
+    },
+    {
+      "reason": "common_text",
+      "words": 12,
+      "passage": "• \nThe Board of Governors of the Federal Reserve System voted unanimously to",
+      "page": 3,
+      "block": 5,
+      "start_char": 0,
+      "end_char": 76
+    },
+    {
+      "reason": "common_text",
+      "words": 48,
+      "passage": "• \nAs part of its policy decision, the Federal Open Market Committee voted to \nauthorize and direct the Open Market Desk at the Federal Reserve Bank of New \nYork, until instructed otherwise, to execute transactions in the System Open \nMarket Account in accordance with the following domestic policy directive:",
+      "page": 3,
+      "block": 6,
+      "start_char": 0,
+      "end_char": 309
+    },
+    {
+      "reason": "common_text",
+      "words": 10,
+      "passage": "Small deviations from these amounts for operational \nreasons are acceptable.",
+      "page": 3,
+      "block": 8,
+      "start_char": 477,
+      "end_char": 553
+    },
+    {
+      "reason": "common_text",
+      "words": 28,
+      "passage": "The Committee also directs the Desk to engage in dollar roll and coupon swap \ntransactions as necessary to facilitate settlement of the Federal Reserve’s \nagency mortgage-backed securities transactions.”",
+      "page": 3,
+      "block": 9,
+      "start_char": 0,
+      "end_char": 203
+    },
+    {
+      "reason": "common_text",
+      "words": 32,
+      "passage": "• \nIn a related action, the Board of Governors of the Federal Reserve System voted \nunanimously to approve the establishment of the primary credit rate at the existing \nlevel of 3.00 percent.",
+      "page": 3,
+      "block": 10,
+      "start_char": 0,
+      "end_char": 191
+    },
+    {
+      "reason": "common_text",
+      "words": 1,
+      "passage": "(more)",
+      "page": 3,
+      "block": 11,
+      "start_char": 0,
+      "end_char": 6
+    },
+    {
+      "reason": "shared_margin",
+      "words": 1,
+      "passage": "- 2 -",
+      "page": 4,
+      "block": 2,
+      "start_char": 0,
+      "end_char": 5
+    },
+    {
+      "reason": "common_text",
+      "words": 36,
+      "passage": "This information will be updated as appropriate to reflect decisions of the Federal Open \nMarket Committee or the Board of Governors regarding details of the Federal Reserve’s \noperational tools and approach used to implement monetary policy.",
+      "page": 4,
+      "block": 3,
+      "start_char": 0,
+      "end_char": 242
+    },
+    {
+      "reason": "common_text",
+      "words": 20,
+      "passage": "More information regarding open market operations and reinvestments may be found on \nthe Federal Reserve Bank of New York’s website.",
+      "page": 4,
+      "block": 4,
+      "start_char": 0,
+      "end_char": 132
+    }
+  ],
+  "eligible_words": 409,
+  "external_eligible_words": 768,
+  "peer_matched_words": 348,
+  "external_matched_words": 0,
+  "warnings": [
+    "possible_template_or_revision_family"
+  ],
+  "transcript": []
+}

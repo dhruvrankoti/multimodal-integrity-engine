@@ -1,0 +1,391 @@
+{
+  "provenance": "Twelve federal records, one copy, one LLM example and a zero-byte PDF. Relationships describe source reuse, not misconduct.",
+  "institutional_evidence": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability.",
+  "peer_pairs": [
+    [
+      "fomc-20190130.pdf",
+      "fomc-20190320.pdf",
+      "institutional_reuse"
+    ],
+    [
+      "fomc-20190130.pdf",
+      "fomc-20190501.pdf",
+      "institutional_reuse"
+    ],
+    [
+      "fomc-20190130.pdf",
+      "fomc-20190619.pdf",
+      "institutional_reuse"
+    ],
+    [
+      "fomc-20190320.pdf",
+      "fomc-20190501.pdf",
+      "institutional_reuse"
+    ],
+    [
+      "fomc-20190320.pdf",
+      "fomc-20190619.pdf",
+      "institutional_reuse"
+    ],
+    [
+      "fomc-20190501.pdf",
+      "fomc-20190619.pdf",
+      "institutional_reuse"
+    ],
+    [
+      "parks.docx",
+      "parks-brief.docx",
+      "official_summary"
+    ],
+    [
+      "labor.mp4",
+      "labor.pdf",
+      "cross_modal"
+    ],
+    [
+      "middle.mp4",
+      "middle.docx",
+      "cross_modal"
+    ],
+    [
+      "parks-brief.docx",
+      "parks-copy.docx",
+      "exact_copy"
+    ],
+    [
+      "parks.docx",
+      "parks-copy.docx",
+      "official_summary"
+    ]
+  ],
+  "references": {
+    "middle-archive.txt": {
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/10/08/weekly-address-continuing-strengthen-middle-class",
+      "sha256": "76c44dbdafa1b82f8ba184d5d0eef83dc595fbb74e9e681e969007b7c2f28f62",
+      "passages": [
+        "Getting wages to rise again was a harder task. Even before the recession, working Americans faced decades of slow wage growth. Between 1980 and 2007, real wages barely grew each year. But because the policies we’ve put in place are working, working families are finally seeing their wages and incomes rise, too. Since 2012, wages have grown around 20 times faster than they did over the almost three decades between 1980 and 2007.",
+        "Last year, folks’ typical household income rose by $2,800. That’s the single biggest increase on record. And across every race and age group in America, incomes rose and poverty rates fell. We lifted 3.5 million people out of poverty – the largest one-year drop in the poverty rate since 1968."
+      ]
+    },
+    "labor-archive.txt": {
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/03/weekly-address-building-upon-legacy-labor-day",
+      "sha256": "4349448d9208af15d2a18ed47fcd44b024188b30421d1f33826ff9fb34e1a47a",
+      "passages": [
+        "For generations, every time the economy changed, hardworking Americans marched and organized and joined unions to demand not simply a bigger paycheck for themselves, but better conditions and more security for the folks working next to them, too. Their efforts are why we can enjoy things like the 40-hour workweek, overtime pay, and a minimum wage. Their efforts are why we can depend on health insurance, Social Security, Medicare, and retirement plans.",
+        "All of that progress is stamped with the union label. All of that progress was fueled with a simple belief: that our economy works better when it works for everybody."
+      ]
+    },
+    "holiday-archive.txt": {
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/12/24/weekly-address-merry-christmas-president-and-first-lady",
+      "sha256": "99c58e6ad421a26199eb436cd8f1fcb93438fc23be067dc43b2f526621502665",
+      "passages": [
+        "In this week’s address, the President and the First Lady wished all Americans a Merry Christmas and Happy Holidays. They reflected on the honor of serving the American people as President and First Lady over the past eight years and the progress that has been made. The President and the First Lady recognized our troops and their families for their service, and they encouraged everyone to visit JoiningForces.gov to find out how to support service members, veterans, and military families in your community."
+      ]
+    }
+  },
+  "submissions": [
+    {
+      "id": "fomc-20190130.pdf",
+      "type": "pdf",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Original Federal Reserve statement and implementation note, unchanged",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190130a1.pdf",
+      "source_sha256": "dcdad7c8024f3b3d37a14ccbe5baa54f7d3c41ab54aa0aae6ce35a0a6335f05e",
+      "sha256": "dcdad7c8024f3b3d37a14ccbe5baa54f7d3c41ab54aa0aae6ce35a0a6335f05e",
+      "peer_sources": {
+        "fomc-20190320.pdf": "institutional_reuse",
+        "fomc-20190501.pdf": "institutional_reuse",
+        "fomc-20190619.pdf": "institutional_reuse"
+      },
+      "external_sources": []
+    },
+    {
+      "id": "fomc-20190320.pdf",
+      "type": "pdf",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Original Federal Reserve statement and implementation note, unchanged",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190320a1.pdf",
+      "source_sha256": "dac76e9b02cdec471ee34e341ebcf418179e77b4b2a7261e419a085e106cc371",
+      "sha256": "dac76e9b02cdec471ee34e341ebcf418179e77b4b2a7261e419a085e106cc371",
+      "peer_sources": {
+        "fomc-20190130.pdf": "institutional_reuse",
+        "fomc-20190501.pdf": "institutional_reuse",
+        "fomc-20190619.pdf": "institutional_reuse"
+      },
+      "external_sources": []
+    },
+    {
+      "id": "fomc-20190501.pdf",
+      "type": "pdf",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Original Federal Reserve statement and implementation note, unchanged",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190501a1.pdf",
+      "source_sha256": "7ee47fab7c961682ca133aad29a111eb44877c4399b7cbda5b160d4bcd784c84",
+      "sha256": "7ee47fab7c961682ca133aad29a111eb44877c4399b7cbda5b160d4bcd784c84",
+      "peer_sources": {
+        "fomc-20190130.pdf": "institutional_reuse",
+        "fomc-20190320.pdf": "institutional_reuse",
+        "fomc-20190619.pdf": "institutional_reuse"
+      },
+      "external_sources": []
+    },
+    {
+      "id": "fomc-20190619.pdf",
+      "type": "pdf",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Original Federal Reserve statement and implementation note, unchanged",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190619a1.pdf",
+      "source_sha256": "3fbab280e6794b6dbd2acfeec3047e5c38dea13eb3ce0cf616d6b023c10fb86f",
+      "sha256": "3fbab280e6794b6dbd2acfeec3047e5c38dea13eb3ce0cf616d6b023c10fb86f",
+      "peer_sources": {
+        "fomc-20190130.pdf": "institutional_reuse",
+        "fomc-20190320.pdf": "institutional_reuse",
+        "fomc-20190501.pdf": "institutional_reuse"
+      },
+      "external_sources": []
+    },
+    {
+      "id": "labor.pdf",
+      "type": "pdf",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Published White House remarks, reflowed from transcript paragraphs",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/03/weekly-address-building-upon-legacy-labor-day",
+      "source_sha256": "1e038ea5c717492162d9afc3f763c9b07f65b854144f5dc8debac76ea75a0030",
+      "sha256": "c559f31f6354be2324421e76bd5001bd12724555d187e68b08630bad9f4e5826",
+      "peer_sources": {
+        "labor.mp4": "cross_modal"
+      },
+      "external_sources": [
+        "labor-archive.txt"
+      ],
+      "passages": [
+        "Hi everybody. Before you fire up the barbecue for the long weekend, I want to talk a little bit about the reason we get to celebrate Labor Day – and that’s the labor movement that helped build this country and our middle class.",
+        "For generations, every time the economy changed, hardworking Americans marched and organized and joined unions to demand not simply a bigger paycheck for themselves, but better conditions and more security for the folks working next to them, too. Their efforts are why we can enjoy things like the 40-hour workweek, overtime pay, and a minimum wage. Their efforts are why we can depend on health insurance, Social Security, Medicare, and retirement plans.",
+        "All of that progress is stamped with the union label. All of that progress was fueled with a simple belief: that our economy works better when it works for everybody.",
+        "That’s the spirit that’s made the progress of these past seven and a half years possible. We’ve rescued our economy from another depression, cut our unemployment rate in half, and unleashed the longest string total job growth on record. And we’ve focused on making sure that the gains of a growing economy don’t just flow to a few at the top, but to everybody.",
+        "It’s why we took action to help millions of workers finally collect the overtime pay they’ve earned. It’s why I issued a call to raise the minimum wage, and when Congress ignored that call, 18 states and the District of Columbia, plus another 51 cities and counties went ahead and gave their workers a raise. It’s why the very first bill I signed was the Lilly Ledbetter Fair Pay Act; why we gave paid sick days to federal contractors; why we’ve fought for worker safety and the right to organize.",
+        "And we’ve made good progress. For a few years after the recession, the top one percent did capture almost all income gains. But that share has been cut by almost half. Last year, income for everybody else grew at the fastest pace since the 1990s. And another 20 million Americans know the financial security of health insurance.",
+        "I’ll be the first to say we’ve got more work to do in the years ahead. Now, I know we’re in the heat of a more raucous political season than usual. But we can’t get so distracted by the latest bluster that we lose sight of the policies that will actually help working families get ahead. Because the truth is, that’s what’s caused some of the frustration that’s roiling our politics right now – too many working folks still feel left behind by an economy that’s constantly changing.",
+        "So as a country, we’ve got some choices to make. Do we want to be a country where the typical woman working full-time earns 79 cents for every dollar a man makes – or one where they earn equal pay for equal work? Do we want a future where inequality rises as union membership keeps falling – or one where wages are rising for everybody and workers have a say in their prospects? Are we a people who just talk about family values while remaining the only developed nation that doesn’t offer its workers paid maternity leave – or are we a people who actually value families, and make paid family leave an economic priority for working parents?",
+        "These are the kinds of choices in front of us. And if we’re going to restore the sense that hard work is rewarded with a fair shot to get ahead, we’re going to have to follow the lead of all those who came before us. That means standing up not just for ourselves, but for the father clocking into the plant, the sales clerk working long and unpredictable hours, or the mother riding the bus to work across town, even on Labor Day – folks who work as hard as we do. And it means exercising our rights to speak up in the workplace, to join a union, and above all, to vote.",
+        "That’s the legacy we celebrate on Labor Day. And I’m confident that that’s the legacy that we’ll build upon in the years ahead.",
+        "Thanks everybody. Happy Labor Day. Enjoy the long weekend."
+      ]
+    },
+    {
+      "id": "middle.docx",
+      "type": "docx",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Published White House remarks, reflowed from transcript paragraphs",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/10/08/weekly-address-continuing-strengthen-middle-class",
+      "source_sha256": "500f35e513325e27b4e8fa14a6f646edc7e4d6d69a9438482be7a48d9eb9e4c5",
+      "sha256": "61fd71ee8d42089868c69293c4194e7f8053c7d82559540c9cefd524da2a2bea",
+      "peer_sources": {
+        "middle.mp4": "cross_modal"
+      },
+      "external_sources": [
+        "middle-archive.txt"
+      ],
+      "passages": [
+        "Hi, everybody. Eight years ago, we were in the early stages of what would become the worst economic crisis of our lifetimes. It was a scary time. We didn’t even know where the bottom would be.",
+        "But thanks to your hard work and determination, and some smart decisions we made, today’s a different story. We turned a recession into a record streak of job growth, creating more than 15 million new private-sector jobs and cutting the unemployment rate in half.",
+        "Getting wages to rise again was a harder task. Even before the recession, working Americans faced decades of slow wage growth. Between 1980 and 2007, real wages barely grew each year. But because the policies we’ve put in place are working, working families are finally seeing their wages and incomes rise, too. Since 2012, wages have grown around 20 times faster than they did over the almost three decades between 1980 and 2007.",
+        "Last year, folks’ typical household income rose by $2,800. That’s the single biggest increase on record. And across every race and age group in America, incomes rose and poverty rates fell. We lifted 3.5 million people out of poverty – the largest one-year drop in the poverty rate since 1968.",
+        "What’s more, lower- and middle-income families saw the biggest boost in incomes – in part because 18 states and the District, as well as more than 50 communities, have given millions of Americans a raise by raising the minimum wage. And states that have raised their minimum wage have seen stronger earnings growth in low-wage jobs compared to states that have not.",
+        "Strengthening benefits at work helps, too. Last week, for example, I took action to make sure up to one million more workers can earn seven days of paid sick leave on the job. We’re also helping states expand opportunities for workers to save for retirement. But there’s a lot more we should do to strengthen the middle class and help more Americans get ahead. Making childcare more affordable, for example. Making sure women earn equal pay for equal work. Guaranteeing paid family and sick leave. Increasing the federal minimum wage. Preparing workers for the jobs of the future. And closing tax loopholes that benefit just the wealthy and big corporations.",
+        "Now we just need a Congress that cares about these issues – one that will finally put politics aside and act on these commonsense ideas. That’s how we’ll build on the progress we’ve made over these past eight years, and achieve one thing we should all agree on – securing a brighter future for all our children.",
+        "Thanks everybody. Have a great weekend."
+      ]
+    },
+    {
+      "id": "parks.docx",
+      "type": "docx",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Published White House remarks, reflowed from transcript paragraphs",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/08/20/weekly-address-celebrating-100th-anniversary-national-park-service",
+      "source_sha256": "667f7b154e0aa5dcb536dc46373046b3fa90762706e5614642aa0248169328d1",
+      "sha256": "c32680e01c533af1bf964f1a81cce2917ee346d2a76fe82fa2f257d58ad5c9aa",
+      "peer_sources": {
+        "parks-brief.docx": "official_summary",
+        "parks-copy.docx": "official_summary"
+      },
+      "external_sources": [],
+      "passages": [
+        "Hi everybody. Earlier this summer, Michelle, Malia, Sasha and I headed west—to the national parks at Carlsbad Caverns and Yosemite. And I’ve got to say, it was a breath of fresh air. We explored hundreds of feet underground, standing beneath dripping stalactites in New Mexico. We hiked up a misty trail next to a waterfall in California. And I even took a few pictures of my own – not bad, right?",
+        "But the truth is, no camera – especially one with me behind it – can fully capture the beauty and majesty of America’s national parks. From Glacier and Denali to Gettysburg and Seneca Falls, our more than 400 parks and other sites capture our history and our sense of wonder. As FDR once said: “There is nothing so American as our national parks… the fundamental idea behind the parks… is that the country belongs to the people.”",
+        "This month, we’re celebrating the 100th anniversary of the National Park Service. And I want to encourage all of you to “Find Your Park” so that you and your family can experience these sacred places, too. If you’re a military family, you can even get in free through Michelle and Jill Biden’s Joining Forces initiative. And if you’ve got a fourth grader in your family, you can get a free pass, too, by going to EveryKidInAPark.org.",
+        "I hope you do. Because all across the country, the National Park Service is preparing for a big year. We’re revitalizing a grove of giant Sequoias in Yosemite; repairing the Lincoln Memorial; and enhancing the iconic entrance to our first national park at Yellowstone.",
+        "As President, I’m proud to have built upon America’s tradition of conservation. We’ve protected more than 265 million acres of public lands and waters – more than any administration in history. We’ve recovered endangered wildlife species and restored vulnerable ecosystems. We’ve designated new monuments to Cesar Chavez in California, the Pullman porters in Chicago, and the folks who stood up for equality at Stonewall in New York – to better reflect the full history of our nation. And we’ve got more work to do to preserve our lands, culture, and history. So we’re not done yet.",
+        "As we look ahead, the threat of climate change means that protecting our public lands and waters is more important than ever. Rising temperatures could mean no more glaciers in Glacier National Park. No more Joshua Trees in Joshua Tree National Park. Rising seas could destroy vital ecosystems in the Everglades, even threaten Ellis Island and the Statue of Liberty.",
+        "So in the coming years and decades, we have to have the foresight, and the faith in our future, to do what it takes to protect our parks and protect our planet for generations to come. Because these parks belong to all of us. And they’re worth celebrating – not just this year, but every year. Thanks everybody. Have a great weekend. And see you in the parks!"
+      ]
+    },
+    {
+      "id": "parks-brief.docx",
+      "type": "docx",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Original press office summary, reflowed from opening paragraph",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/08/20/weekly-address-celebrating-100th-anniversary-national-park-service",
+      "source_sha256": "667f7b154e0aa5dcb536dc46373046b3fa90762706e5614642aa0248169328d1",
+      "sha256": "c04f60bedf9110dea86a57eb2dcf13ba9508bd5d970bec885d3ab6080e86695f",
+      "peer_sources": {
+        "parks.docx": "official_summary",
+        "parks-copy.docx": "exact_copy"
+      },
+      "external_sources": [],
+      "passages": [
+        "WASHINGTON, DC — In this week's address, President Obama commemorated the 100th anniversary of the National Park Service and encouraged Americans to \"Find Your Park.\" First Lady Michelle Obama and Mrs. Laura Bush are serving as honorary co-chairs of the National Parks Centennial Celebration to raise awareness and help Americans connect with their favorite parks and public lands. Today, military families can access all national parks for free through the Joining Forces initiative, and families with a fourth grader can get a free pass by visiting EveryKidInAPark.org. The President emphasized his commitment to building on the American tradition of conservation - noting his record of protecting more lands and waters than any other administration. With the threat of climate change, the President said that protecting our public lands and waters is more important than ever. In the years to come, we must do what we can to continue to protect our parks and our planet for future generations."
+      ]
+    },
+    {
+      "id": "market.docx",
+      "type": "docx",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Published White House remarks, reflowed from transcript paragraphs",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/04/16/weekly-address-ensuring-our-free-market-works-everyone",
+      "source_sha256": "7173e0de9e5c230ae345e43e379e0008e0cd3ccd94866081e4243206a339f930",
+      "sha256": "884061d49c32ddce752edc233ca119b98a6eab4c2c7d6c302f790fdbfe264d9b",
+      "peer_sources": {},
+      "external_sources": [],
+      "passages": [
+        "Hello, everybody. One of America’s greatest strengths is our free market. A thriving private sector is the lifeblood of our economy – it’s how we create jobs, expand opportunities, and give everybody a shot at success. It’s what has made America the strongest country on Earth.",
+        "The most essential ingredient in a healthy free market is competition. But right now, too many companies are engaging in behaviors that stifle competition – like blocking new competitors from entering the market or limiting the information and options that give consumers real choice. As a consequence, the rest of us pay higher prices for lower quality products and services. Workers receive lower wages than they otherwise would. Small businesses and entrepreneurs can get squeezed out of the market. And none of that is fair – or good for our economy.",
+        "The deck should not be stacked in favor of the wealthiest individuals and the biggest corporations, against working Americans. That’s why my administration is doing everything we can to reverse this trend and promote more competition in the marketplace. In addition to enforcing the rules on the books, I’ve directed federal agencies to identify anti-competitive behavior in different industries, and find new and specific ways to promote competition.",
+        "One industry that’s ripe for change is cable TV. Right now, 99 percent of cable and satellite TV customers rent set-top boxes from their providers. According to one survey, this costs households an average of more than $230 per year. We spend some $20 billion to rent these devices. While we have almost unlimited choice in what we watch on television, from traditional programming to online content, there’s next to no competition to build a better, user-friendly product that allows you to easily access all this content in one place. So most consumers just rent whatever the cable company offers. Because we have to. That means companies have little incentive to innovate. As a consequence, we need multiple devices and controllers to access content from different sources. That makes no sense.",
+        "So my administration has encouraged the FCC to remove the barriers to competition that prevent new players from offering innovative cable box options to consumers.",
+        "We know this works. For years, Americans had to rent our telephones from the phone company. This was a while ago, but when the FCC finally unlocked competition for home phones, the marketplace was flooded with all kinds of phone options with new features, and at different price points. Consumers suddenly had many options. And the whole industry moved forward as a result. The same can happen with cable boxes, and in dozens of areas of our economy – all of which can make a difference in your everyday life.",
+        "The bottom line is, competition is good for consumers, workers, businesses, and our economy. So I’m going to keep doing everything I can to make sure that our free market works for everyone. Thanks, and have a great weekend."
+      ]
+    },
+    {
+      "id": "cures.docx",
+      "type": "docx",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Published White House remarks, reflowed from transcript paragraphs",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/12/03/weekly-address-pass-21st-century-cures-act",
+      "source_sha256": "8c5d974f196eead0fefc600d9efb5ebaf55ef05d22d421f45f19c3587e03b545",
+      "sha256": "c55980fafd8bd634926a5a714217edaf617d01b6b6796f921fdbbfaa6299f38a",
+      "peer_sources": {},
+      "external_sources": [],
+      "passages": [
+        "Hi, everybody. On the first day of my administration, I promised to restore science to its rightful place. I told you we would unleash American innovation and technology to tackle the health challenges of our time. Over the last eight years, we’ve delivered on that promise in many ways, both big and small -- including, of course, providing health coverage to 20 million more Americans, and making health care more affordable for all Americans.",
+        "Right now we have the chance to put our best minds to work one more time -- and in a big way. There’s a bill in Congress that could help unlock cures Alzheimer’s, end cancer as we know it, and help people seeking treatment for opioid addiction finally get the help they need. It’s called the 21st Century Cures Act. It’s an opportunity to save lives, and an opportunity we just can’t miss.",
+        "This bill would do a lot of good things at once. Let me tell you about five of them:",
+        "First, it will make real investments this year to combat the heroin and prescription drug epidemic that’s plaguing so many of our communities. Drug overdoses now take more lives every year than traffic accidents, and deaths from opioid overdoses have nearly quadrupled since 1999. Under Obamacare, health plans in the Marketplace have to include coverage for treatment, but there’s more we need to do. For nearly a year, I’ve been calling for this investment so hundreds of thousands of Americans can get the treatment they need, and I’m glad Congress is finally getting it done.",
+        "The second thing the Cures Act does is make a significant investment in Joe Biden’s Cancer Moonshot. In my State of the Union Address this year, I set a goal of making America the country that ends cancer once and for all -- and I put the Vice President in charge of Mission Control. This bill will allow us to invest in promising new therapies, in new ways to detect and prevent cancer, and to develop more vaccines for cancer just as we have them for measles or mumps. Joe’s done an incredible job -- this bill is a chance for Congress to do its part, too.",
+        "Third, we’ll be giving researchers the resources they need to help identify ways to treat, cure, and prevent all kinds of brain disorders. Alzheimer’s. Epilepsy. Traumatic Brain Injury. And it also supports the Precision Medicine Initiative, an effort we started to bring doctors and data together to develop treatments and health care that one day can be tailored specifically to you. That can lead to some big breakthroughs.",
+        "Fourth, the Cures Act includes bipartisan mental health reforms, including important programs for suicide prevention.",
+        "And fifth, we’re making sure the FDA incorporates patients’ voices -- your voices -- into the decisions they make as they develop drugs. So that’s what the 21st Century Cures Act is all about. Like all good legislation, it reflects compromise. This week, the House passed it overwhelmingly, and in bipartisan fashion. The Senate will vote in the next few days, and I hope they’ll do the same. I’ll sign it as soon as it reaches my desk, because like a lot of you, I’ve lost people I love to cancer. I hear every day from Americans whose loved ones are suffering from addiction and other debilitating diseases. And I believe we should seize every chance we have to find cures as soon as possible. When it’s your family, hope can’t come soon enough.",
+        "Thanks, everybody, and have a great weekend."
+      ]
+    },
+    {
+      "id": "labor.mp4",
+      "type": "mp4",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Original archived video and natural speech, time cut and transcode only",
+      "url": "https://obamawhitehouse.archives.gov/videos/2016/September/20160903_Weekly_Address_HD.mp4",
+      "source_sha256": "f9740fac2ad2ce67981a85ea86cef4cd221b335f715b4aa177a829b14762e371",
+      "sha256": "63e3fd4c7ebfafc66f679120ef90110522e85d16d54635e13860b58a44b9746d",
+      "peer_sources": {
+        "labor.pdf": "cross_modal"
+      },
+      "external_sources": [
+        "labor-archive.txt"
+      ],
+      "clip_seconds": [
+        23.94,
+        52.85
+      ],
+      "passages": [
+        "For generations, every time the economy changed, hardworking Americans marched and organized and joined unions to demand not simply a bigger paycheck for themselves, but better conditions and more security for the folks working next to them, too. Their efforts are why we can enjoy things like the 40-hour workweek, overtime pay, and a minimum wage. Their efforts are why we can depend on health insurance, Social Security, Medicare, and retirement plans."
+      ],
+      "script_url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/03/weekly-address-building-upon-legacy-labor-day",
+      "archive_page": "https://obamawhitehouse.archives.gov/photos-and-video/video/2016/09/03/weekly-address-building-upon-legacy-labor-day"
+    },
+    {
+      "id": "middle.mp4",
+      "type": "mp4",
+      "status": "ok",
+      "role": "published",
+      "provenance": "Original archived video and natural speech, time cut and transcode only",
+      "url": "https://obamawhitehouse.archives.gov/videos/2016/October/20161008_Weekly_Address_HD.mp4",
+      "source_sha256": "3f5470ba0dc98db623d2a04dfc98dda0ba466d8d4091623d6b17a5ea423e1a3b",
+      "sha256": "5a61bc73f79b4d56604e5cc7c319cdc58bb0f5a326fbda53c21263da1532a72e",
+      "peer_sources": {
+        "middle.docx": "cross_modal"
+      },
+      "external_sources": [
+        "middle-archive.txt"
+      ],
+      "clip_seconds": [
+        43.74,
+        72.13
+      ],
+      "passages": [
+        "Even before the recession, working Americans faced decades of slow wage growth. Between 1980 and 2007, real wages barely grew each year. But because the policies we’ve put in place are working, working families are finally seeing their wages and incomes rise, too. Since 2012, wages have grown around 20 times faster than they did over the almost three decades between 1980 and 2007."
+      ],
+      "script_url": "https://obamawhitehouse.archives.gov/the-press-office/2016/10/08/weekly-address-continuing-strengthen-middle-class",
+      "archive_page": "https://obamawhitehouse.archives.gov/photos-and-video/video/2016/10/08/weekly-address-continuing-strengthen-middle-class"
+    },
+    {
+      "id": "parks-copy.docx",
+      "type": "docx",
+      "status": "ok",
+      "role": "copy",
+      "provenance": "Byte-for-byte copy of parks-brief.docx",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/08/20/weekly-address-celebrating-100th-anniversary-national-park-service",
+      "source_sha256": "667f7b154e0aa5dcb536dc46373046b3fa90762706e5614642aa0248169328d1",
+      "sha256": "c04f60bedf9110dea86a57eb2dcf13ba9508bd5d970bec885d3ab6080e86695f",
+      "peer_sources": {
+        "parks-brief.docx": "exact_copy",
+        "parks.docx": "official_summary"
+      },
+      "external_sources": [],
+      "passages": [
+        "WASHINGTON, DC — In this week's address, President Obama commemorated the 100th anniversary of the National Park Service and encouraged Americans to \"Find Your Park.\" First Lady Michelle Obama and Mrs. Laura Bush are serving as honorary co-chairs of the National Parks Centennial Celebration to raise awareness and help Americans connect with their favorite parks and public lands. Today, military families can access all national parks for free through the Joining Forces initiative, and families with a fourth grader can get a free pass by visiting EveryKidInAPark.org. The President emphasized his commitment to building on the American tradition of conservation - noting his record of protecting more lands and waters than any other administration. With the threat of climate change, the President said that protecting our public lands and waters is more important than ever. In the years to come, we must do what we can to continue to protect our parks and our planet for future generations."
+      ]
+    },
+    {
+      "id": "depot.docx",
+      "type": "docx",
+      "status": "ok",
+      "role": "llm",
+      "provenance": "LLM-generated logistics memo written by Codex for this assessment.",
+      "url": null,
+      "source_sha256": null,
+      "sha256": "9384f0f448efdca9a7655ce20fef0ed57e003a32a95634bd19394de1ef81ce8a",
+      "peer_sources": {},
+      "external_sources": [],
+      "passages": [
+        "The depot sends a van to every collection point at six each evening. Last Tuesday, three of those vans came back with fewer than ten parcels each. The drivers still spent forty minutes waiting for the last shop to close.",
+        "For the next four weeks, let each shop report its parcel count at five. A dispatcher can combine two stops when the parcels fit in one van and both shops agree to the revised pickup time. Keep a spare van at the depot for late orders.",
+        "We should track the cost per collected parcel alongside the number of missed pickups. A cheaper route is a poor bargain if merchants have to issue refunds. Compare each Tuesday with the previous four Tuesdays and record any road closures before deciding whether to extend the trial."
+      ]
+    },
+    {
+      "id": "empty.pdf",
+      "type": "pdf",
+      "status": "skipped",
+      "role": "fault",
+      "provenance": "Intentional zero-byte upload",
+      "url": null,
+      "source_sha256": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "peer_sources": {},
+      "external_sources": [],
+      "expected_warning": "empty_file"
+    }
+  ]
+}

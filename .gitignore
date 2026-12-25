@@ -1,0 +1,15 @@
+.venv/
+.models/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.log
+.env
+.DS_Store
+build/
+dist/
+local_reports/
+.sources/
+modal_output/

@@ -1,0 +1,54 @@
+{
+  "train_count": 3668,
+  "training_sha256": "61fd41301e0e244b0420c4350a170c8e7cf64740335fc875a4af2d79af0df0af",
+  "cutoff": 0.5,
+  "validation": {
+    "n": 408,
+    "tp": 249,
+    "tn": 61,
+    "fp": 68,
+    "fn": 30,
+    "precision": 0.7855,
+    "recall": 0.8925,
+    "f1": 0.8356,
+    "specificity": 0.4729,
+    "accuracy": 0.7598
+  },
+  "validation_without_seen_sentences": {
+    "n": 365,
+    "tp": 229,
+    "tn": 53,
+    "fp": 59,
+    "fn": 24,
+    "precision": 0.7951,
+    "recall": 0.9051,
+    "f1": 0.8466,
+    "specificity": 0.4732,
+    "accuracy": 0.7726
+  },
+  "test": {
+    "n": 1725,
+    "tp": 1005,
+    "tn": 300,
+    "fp": 278,
+    "fn": 142,
+    "precision": 0.7833,
+    "recall": 0.8762,
+    "f1": 0.8272,
+    "specificity": 0.519,
+    "accuracy": 0.7565
+  },
+  "test_without_seen_sentences": {
+    "n": 1458,
+    "tp": 866,
+    "tn": 235,
+    "fp": 235,
+    "fn": 122,
+    "precision": 0.7866,
+    "recall": 0.8765,
+    "f1": 0.8291,
+    "specificity": 0.5,
+    "accuracy": 0.7551
+  },
+  "benchmark_seconds": 83.874
+}

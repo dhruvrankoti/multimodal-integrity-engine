@@ -1,0 +1,43 @@
+{
+  "document_id": "market.docx",
+  "status": "ok",
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 99.818
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "486 eligible words after peer filtering. No qualifying overlaps in the available sources.",
+  "ai_indicator": {
+    "value": 99.818,
+    "model": "fakespot-ai/roberta-base-ai-text-detection-v1",
+    "revision": "f9cdb14d1f8b105f597d80fa7b56f20c6ea0e9db",
+    "words": 486,
+    "tokens": 582,
+    "windows": [
+      {
+        "tokens": 291,
+        "score": 99.973
+      },
+      {
+        "tokens": 291,
+        "score": 99.663
+      }
+    ],
+    "review": false,
+    "decision": "below cutoff",
+    "rule": "Review at 99.9",
+    "reason": "Uncalibrated writing score. Formal or edited prose may mislead the model.",
+    "cutoff": 99.9
+  },
+  "excluded": [],
+  "eligible_words": 486,
+  "external_eligible_words": 486,
+  "peer_matched_words": 0,
+  "external_matched_words": 0,
+  "warnings": [],
+  "transcript": []
+}

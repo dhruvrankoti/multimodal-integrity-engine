@@ -1,0 +1,14 @@
+[tool.pytest.ini_options]
+# Keep the native standard handles intact while the Windows FAISS DLL loads.
+addopts = "--capture=sys"
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["integration: requires the real CPU models, FFmpeg and sample files"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+exclude = [".venv", ".models"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

@@ -1,0 +1,252 @@
+{
+  "files": 15,
+  "evaluated": 14,
+  "failed_or_skipped": [
+    {
+      "document_id": "empty.pdf",
+      "status": "skipped",
+      "total_integrity_risk": "UNAVAILABLE",
+      "scores": {
+        "peer_similarity_percentage": null,
+        "external_similarity_percentage": null,
+        "ai_generated_probability": null
+      },
+      "warnings": [
+        "empty_file"
+      ],
+      "writing_decision": "abstained"
+    }
+  ],
+  "reference_status": {
+    "holiday-archive.txt": {
+      "status": "ok",
+      "warnings": []
+    },
+    "labor-archive.txt": {
+      "status": "ok",
+      "warnings": []
+    },
+    "middle-archive.txt": {
+      "status": "ok",
+      "warnings": []
+    }
+  },
+  "peer_chunks": 438,
+  "reference_chunks": 29,
+  "external_query_chunks": 560,
+  "unique_embeddings": 467,
+  "timings": {
+    "ingest_seconds": 8.469,
+    "model_and_preparation_seconds": 5.218,
+    "embedding_and_index_seconds": 3.601,
+    "search_and_reports_seconds": 5.872
+  },
+  "settings": {
+    "threshold": 0.75,
+    "context_floor": 0.55,
+    "max_tokens": 224,
+    "batch_size": 32,
+    "common_documents": 4,
+    "min_semantic_words": 7,
+    "medium_coverage": 15,
+    "high_coverage": 50,
+    "min_risk_words": 20,
+    "ai_review": 99.9,
+    "short_primary": 99.99,
+    "short_confirm": 98.523,
+    "medium_primary": 99.8,
+    "medium_confirm": 97.378
+  },
+  "documents": [
+    {
+      "document_id": "cures.docx",
+      "status": "ok",
+      "total_integrity_risk": "LOW",
+      "scores": {
+        "peer_similarity_percentage": 0.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 76.422
+      },
+      "warnings": [],
+      "writing_decision": "below cutoff"
+    },
+    {
+      "document_id": "depot.docx",
+      "status": "ok",
+      "total_integrity_risk": "LOW",
+      "scores": {
+        "peer_similarity_percentage": 0.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 4.589
+      },
+      "warnings": [],
+      "writing_decision": "inconclusive"
+    },
+    {
+      "document_id": "empty.pdf",
+      "status": "skipped",
+      "total_integrity_risk": "UNAVAILABLE",
+      "scores": {
+        "peer_similarity_percentage": null,
+        "external_similarity_percentage": null,
+        "ai_generated_probability": null
+      },
+      "warnings": [
+        "empty_file"
+      ],
+      "writing_decision": "abstained"
+    },
+    {
+      "document_id": "fomc-20190130.pdf",
+      "status": "ok",
+      "total_integrity_risk": "HIGH",
+      "scores": {
+        "peer_similarity_percentage": 84.73,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 83.204
+      },
+      "warnings": [
+        "possible_template_or_revision_family"
+      ],
+      "writing_decision": "below cutoff"
+    },
+    {
+      "document_id": "fomc-20190320.pdf",
+      "status": "ok",
+      "total_integrity_risk": "HIGH",
+      "scores": {
+        "peer_similarity_percentage": 85.09,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 56.96
+      },
+      "warnings": [
+        "possible_template_or_revision_family"
+      ],
+      "writing_decision": "below cutoff"
+    },
+    {
+      "document_id": "fomc-20190501.pdf",
+      "status": "ok",
+      "total_integrity_risk": "HIGH",
+      "scores": {
+        "peer_similarity_percentage": 85.52,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 53.508
+      },
+      "warnings": [
+        "possible_template_or_revision_family"
+      ],
+      "writing_decision": "below cutoff"
+    },
+    {
+      "document_id": "fomc-20190619.pdf",
+      "status": "ok",
+      "total_integrity_risk": "HIGH",
+      "scores": {
+        "peer_similarity_percentage": 77.2,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 71.234
+      },
+      "warnings": [
+        "possible_template_or_revision_family"
+      ],
+      "writing_decision": "below cutoff"
+    },
+    {
+      "document_id": "labor.mp4",
+      "status": "ok",
+      "total_integrity_risk": "HIGH",
+      "scores": {
+        "peer_similarity_percentage": 79.45,
+        "external_similarity_percentage": 79.45,
+        "ai_generated_probability": null
+      },
+      "warnings": [],
+      "writing_decision": "abstained"
+    },
+    {
+      "document_id": "labor.pdf",
+      "status": "ok",
+      "total_integrity_risk": "LOW",
+      "scores": {
+        "peer_similarity_percentage": 8.27,
+        "external_similarity_percentage": 14.55,
+        "ai_generated_probability": 99.684
+      },
+      "warnings": [],
+      "writing_decision": "below cutoff"
+    },
+    {
+      "document_id": "market.docx",
+      "status": "ok",
+      "total_integrity_risk": "LOW",
+      "scores": {
+        "peer_similarity_percentage": 0.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 99.818
+      },
+      "warnings": [],
+      "writing_decision": "below cutoff"
+    },
+    {
+      "document_id": "middle.docx",
+      "status": "ok",
+      "total_integrity_risk": "MEDIUM",
+      "scores": {
+        "peer_similarity_percentage": 15.6,
+        "external_similarity_percentage": 28.44,
+        "ai_generated_probability": 98.719
+      },
+      "warnings": [],
+      "writing_decision": "below cutoff"
+    },
+    {
+      "document_id": "middle.mp4",
+      "status": "ok",
+      "total_integrity_risk": "HIGH",
+      "scores": {
+        "peer_similarity_percentage": 100.0,
+        "external_similarity_percentage": 100.0,
+        "ai_generated_probability": null
+      },
+      "warnings": [],
+      "writing_decision": "abstained"
+    },
+    {
+      "document_id": "parks-brief.docx",
+      "status": "ok",
+      "total_integrity_risk": "HIGH",
+      "scores": {
+        "peer_similarity_percentage": 100.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 96.51
+      },
+      "warnings": [],
+      "writing_decision": "inconclusive"
+    },
+    {
+      "document_id": "parks-copy.docx",
+      "status": "ok",
+      "total_integrity_risk": "HIGH",
+      "scores": {
+        "peer_similarity_percentage": 100.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 96.51
+      },
+      "warnings": [],
+      "writing_decision": "inconclusive"
+    },
+    {
+      "document_id": "parks.docx",
+      "status": "ok",
+      "total_integrity_risk": "MEDIUM",
+      "scores": {
+        "peer_similarity_percentage": 22.95,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 99.238
+      },
+      "warnings": [],
+      "writing_decision": "below cutoff"
+    }
+  ]
+}
